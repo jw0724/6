@@ -1,0 +1,1468 @@
+[
+  {
+    "id": "v68-act-0-00",
+    "name": "모빌 장식 만들기",
+    "desc": "손재주·기술 · 미니게임",
+    "effects": {
+      "stress": -1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "보호자가 장식의 무게를 고려하여 모빌을 완성했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "모빌 장식 만들기",
+    "catalogStage64": "태아기",
+    "arc": "v68-mobile",
+    "gameFamily": "v68-mobile",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-0-01",
+    "name": "아기에게 남길 편지 쓰기",
+    "desc": "창의성·예술",
+    "effects": {
+      "stress": -1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "보호자가 미래에 읽어 줄 편지에 마음을 담았다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "아기에게 남길 편지 쓰기",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-02",
+    "name": "가족 사진첩 정리",
+    "desc": "사회성·소통",
+    "effects": {
+      "relation": 1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "가족의 추억을 한데 모아 사진첩을 꾸몄다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가족 사진첩 정리",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-03",
+    "name": "출생 후 생활 일정 의논",
+    "desc": "지능·학습",
+    "effects": {
+      "stress": -1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "보호자들이 서로의 일정과 돌봄 역할을 의논했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "출생 후 생활 일정 의논",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-04",
+    "name": "아기 방 색상 고르기",
+    "desc": "창의성·예술",
+    "effects": {
+      "stress": -1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "아기 방의 색과 분위기를 함께 골랐다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "아기 방 색상 고르기",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-05",
+    "name": "아기 그림책 고르기",
+    "desc": "지능·학습",
+    "effects": {
+      "stress": -1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "보호자가 함께 읽을 그림책을 골랐다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "아기 그림책 고르기",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-06",
+    "name": "가족 추억 이야기 나누기",
+    "desc": "사회성·소통",
+    "effects": {
+      "relation": 1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "보호자들이 어린 시절의 기억을 나누었다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가족 추억 이야기 나누기",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-07",
+    "name": "손수건에 무늬 꾸미기",
+    "desc": "손재주·기술",
+    "effects": {
+      "stress": -1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "작은 손수건에 무늬를 꾸몄다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "손수건에 무늬 꾸미기",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-08",
+    "name": "아기 이름 후보 정리",
+    "desc": "사회성·소통",
+    "effects": {
+      "relation": 1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "가족이 서로의 의견을 존중하며 이름 후보를 정리했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "아기 이름 후보 정리",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-0-09",
+    "name": "출생 축하 카드 만들기",
+    "desc": "창의성·예술",
+    "effects": {
+      "stress": -1
+    },
+    "scene": null,
+    "stages": [
+      "태아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "축하 카드에 가족의 기대와 응원을 적었다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "출생 축하 카드 만들기",
+    "catalogStage64": "태아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-00",
+    "name": "공 놀이터에서 튕기기",
+    "desc": "신체·운동 · 미니게임",
+    "effects": {
+      "stat": {
+        "신체": 2
+      },
+      "skill": {
+        "운동": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 3,
+    "primary": "신체",
+    "skill": "운동",
+    "secondary": "사회성",
+    "resultGood": "알록달록 공을 튕기며 놀이를 즐겼다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "공 놀이터에서 튕기기",
+    "catalogStage64": "영유아기",
+    "arc": "v68-bounce",
+    "gameFamily": "v68-bounce",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-1-01",
+    "name": "그림책 조각 복원",
+    "desc": "지능·학습 · 미니게임",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "bedroom",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 3,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "흩어진 그림책 조각을 맞춰 한 장면을 완성했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "그림책 조각 복원",
+    "catalogStage64": "영유아기",
+    "arc": "v68-picture",
+    "gameFamily": "v68-picture",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-1-02",
+    "name": "색종이로 작은 집 꾸미기",
+    "desc": "창의성·예술",
+    "effects": {
+      "stat": {
+        "창의성": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "bedroom",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 2,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "색종이를 골라 작은 집을 꾸몄다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "색종이로 작은 집 꾸미기",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-03",
+    "name": "인형에게 이야기 들려주기",
+    "desc": "사회성·소통",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "bedroom",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "인형을 친구처럼 대하며 이야기를 만들어 보았다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "인형에게 이야기 들려주기",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-04",
+    "name": "가족과 손뼉 놀이",
+    "desc": "손재주·예술",
+    "effects": {
+      "stat": {
+        "손재주": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "living",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "가족과 번갈아 손뼉을 치며 즐겁게 놀았다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가족과 손뼉 놀이",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-05",
+    "name": "나뭇잎 모양 비교",
+    "desc": "지능·학습",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 2,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "다양한 나뭇잎의 모양을 관찰했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "나뭇잎 모양 비교",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-06",
+    "name": "종이컵 쌓고 무너뜨리기",
+    "desc": "손재주·기술",
+    "effects": {
+      "stat": {
+        "손재주": 2
+      },
+      "skill": {
+        "기술": 1
+      },
+      "stress": -2
+    },
+    "scene": "living",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 2,
+    "primary": "손재주",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "종이컵을 쌓으며 균형을 관찰했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "종이컵 쌓고 무너뜨리기",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-07",
+    "name": "친구와 장난감 번갈아 쓰기",
+    "desc": "사회성·소통",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "living",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 2,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "친구와 차례를 지키며 함께 놀았다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "친구와 장난감 번갈아 쓰기",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-08",
+    "name": "가족 그림 일기",
+    "desc": "창의성·예술",
+    "effects": {
+      "stat": {
+        "창의성": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "bedroom",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "가족과 있었던 일을 그림으로 남겼다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가족 그림 일기",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-1-09",
+    "name": "동물 흉내 놀이",
+    "desc": "신체·운동",
+    "effects": {
+      "stat": {
+        "신체": 2
+      },
+      "skill": {
+        "운동": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "영유아기"
+    ],
+    "stageActivity": true,
+    "ageMin": 2,
+    "primary": "신체",
+    "skill": "운동",
+    "secondary": "사회성",
+    "resultGood": "가상의 동물처럼 움직이며 몸으로 표현했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "동물 흉내 놀이",
+    "catalogStage64": "영유아기",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-2-00",
+    "name": "보물섬 지도 탐험",
+    "desc": "지능·기술 · 미니게임",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "기술": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "지도와 나침반을 활용해 보물을 찾았다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "보물섬 지도 탐험",
+    "catalogStage64": "초등학교",
+    "arc": "v68-island",
+    "gameFamily": "v68-island",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-2-01",
+    "name": "종이비행기 비행 대회",
+    "desc": "손재주·기술 · 미니게임",
+    "effects": {
+      "stat": {
+        "손재주": 2
+      },
+      "skill": {
+        "기술": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "바람을 이용한 비행에 도전했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "종이비행기 비행 대회",
+    "catalogStage64": "초등학교",
+    "arc": "v68-glider",
+    "gameFamily": "v68-glider",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-2-02",
+    "name": "방과 후 체스 퍼즐",
+    "desc": "지능·학습 · 미니게임",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "체스 기물의 움직임과 체크메이트를 탐구했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "방과 후 체스 퍼즐",
+    "catalogStage64": "초등학교",
+    "arc": "v68-chess",
+    "gameFamily": "v68-chess",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-2-03",
+    "name": "우리 동네 안내 지도 만들기",
+    "desc": "창의성·예술",
+    "effects": {
+      "stat": {
+        "창의성": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "자주 가는 장소와 길을 그림 지도로 나타냈다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "우리 동네 안내 지도 만들기",
+    "catalogStage64": "초등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-2-04",
+    "name": "친구에게 책 소개하기",
+    "desc": "사회성·소통",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "읽은 책에서 흥미로운 장면을 친구에게 소개했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "친구에게 책 소개하기",
+    "catalogStage64": "초등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-2-05",
+    "name": "교실 식물 관찰 기록",
+    "desc": "지능·학습",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "식물의 변화와 관찰한 특징을 기록했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "교실 식물 관찰 기록",
+    "catalogStage64": "초등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-2-06",
+    "name": "학급 전시물 배치하기",
+    "desc": "손재주·예술",
+    "effects": {
+      "stat": {
+        "손재주": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "친구들의 작품이 잘 보이도록 배치했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "학급 전시물 배치하기",
+    "catalogStage64": "초등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-2-07",
+    "name": "팀 이름과 응원 구호 만들기",
+    "desc": "창의성·소통",
+    "effects": {
+      "stat": {
+        "창의성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "소통",
+    "secondary": "사회성",
+    "resultGood": "팀원과 함께 응원 구호를 만들었다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "팀 이름과 응원 구호 만들기",
+    "catalogStage64": "초등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-2-08",
+    "name": "분리수거 안내 그림 만들기",
+    "desc": "사회성·예술",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "예술",
+    "secondary": "창의성",
+    "resultGood": "친구가 쉽게 이해할 수 있도록 안내 그림을 꾸몄다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "분리수거 안내 그림 만들기",
+    "catalogStage64": "초등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-2-09",
+    "name": "가족과 동네 산책 기록",
+    "desc": "신체·운동",
+    "effects": {
+      "stat": {
+        "신체": 2
+      },
+      "skill": {
+        "운동": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "초등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "신체",
+    "skill": "운동",
+    "secondary": "사회성",
+    "resultGood": "가족과 산책하며 발견한 풍경을 기록했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가족과 동네 산책 기록",
+    "catalogStage64": "초등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-3-00",
+    "name": "도서관 책 배달 봉사",
+    "desc": "사회성·소통 · 미니게임",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "이용자의 요청에 맞춰 책을 찾아 전달했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "도서관 책 배달 봉사",
+    "catalogStage64": "중학교",
+    "arc": "v68-library",
+    "gameFamily": "v68-library",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-3-01",
+    "name": "겨울 컬링 친선 경기",
+    "desc": "신체·운동 · 미니게임",
+    "effects": {
+      "stat": {
+        "신체": 2
+      },
+      "skill": {
+        "운동": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "신체",
+    "skill": "운동",
+    "secondary": "사회성",
+    "resultGood": "스톤의 속도와 위치를 조절하며 친선 경기에 참여했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "겨울 컬링 친선 경기",
+    "catalogStage64": "중학교",
+    "arc": "v68-curl",
+    "gameFamily": "v68-curl",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-3-02",
+    "name": "체스 동아리 전술 연습",
+    "desc": "지능·학습 · 미니게임",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "상대의 응수를 생각하며 체스 퍼즐에 도전했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "체스 동아리 전술 연습",
+    "catalogStage64": "중학교",
+    "arc": "v68-chess",
+    "gameFamily": "v68-chess",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-3-03",
+    "name": "학급 소식지 취재",
+    "desc": "사회성·소통",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "친구들의 의견을 듣고 소식지에 정리했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "학급 소식지 취재",
+    "catalogStage64": "중학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-3-04",
+    "name": "교내 전시 동선 기획",
+    "desc": "창의성·예술",
+    "effects": {
+      "stat": {
+        "창의성": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "방문객이 작품을 자연스럽게 관람할 동선을 제안했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "교내 전시 동선 기획",
+    "catalogStage64": "중학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-3-05",
+    "name": "동아리 발표 리허설",
+    "desc": "매력·소통",
+    "effects": {
+      "stat": {
+        "매력": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "매력",
+    "skill": "소통",
+    "secondary": "사회성",
+    "resultGood": "친구들과 역할을 나누고 발표를 연습했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "동아리 발표 리허설",
+    "catalogStage64": "중학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-3-06",
+    "name": "가상 생태 조사 지도",
+    "desc": "지능·학습",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "관찰한 특징을 지도에 정리하고 비교했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가상 생태 조사 지도",
+    "catalogStage64": "중학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-3-07",
+    "name": "친구와 공동 작품 제작",
+    "desc": "손재주·예술",
+    "effects": {
+      "stat": {
+        "손재주": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "각자 만든 부분을 연결해 작품을 완성했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "친구와 공동 작품 제작",
+    "catalogStage64": "중학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-3-08",
+    "name": "학급 물품 정리 방법 개선",
+    "desc": "손재주·기술",
+    "effects": {
+      "stat": {
+        "손재주": 2
+      },
+      "skill": {
+        "기술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "사용하기 편하도록 학급 물품의 위치를 정리했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "학급 물품 정리 방법 개선",
+    "catalogStage64": "중학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-3-09",
+    "name": "학교 축제 안내 방송 기획",
+    "desc": "창의성·소통",
+    "effects": {
+      "stat": {
+        "창의성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "중학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "소통",
+    "secondary": "사회성",
+    "resultGood": "축제 안내 순서와 멘트를 작성했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "학교 축제 안내 방송 기획",
+    "catalogStage64": "중학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-4-00",
+    "name": "가상 카트 서킷 대회",
+    "desc": "신체·운동 · 미니게임",
+    "effects": {
+      "stat": {
+        "신체": 2
+      },
+      "skill": {
+        "운동": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "신체",
+    "skill": "운동",
+    "secondary": "사회성",
+    "resultGood": "가상 서킷에서 조향과 속도 조절을 연습했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가상 카트 서킷 대회",
+    "catalogStage64": "고등학교",
+    "arc": "v68-kart",
+    "gameFamily": "v68-kart",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-4-01",
+    "name": "별빛 마을 네트워크 설계",
+    "desc": "지능·기술 · 미니게임",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "기술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "제한된 예산 안에서 연결 구조를 설계했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "별빛 마을 네트워크 설계",
+    "catalogStage64": "고등학교",
+    "arc": "v68-network",
+    "gameFamily": "v68-network",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-4-02",
+    "name": "체스 전술 연구 모임",
+    "desc": "지능·학습 · 미니게임",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "학습",
+    "secondary": "사회성",
+    "resultGood": "체스 퍼즐의 여러 후보 수와 응수를 비교했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "체스 전술 연구 모임",
+    "catalogStage64": "고등학교",
+    "arc": "v68-chess",
+    "gameFamily": "v68-chess",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-4-03",
+    "name": "컬링 동아리 전략 대회",
+    "desc": "신체·운동 · 미니게임",
+    "effects": {
+      "stat": {
+        "신체": 2
+      },
+      "skill": {
+        "운동": 1
+      },
+      "stress": -2
+    },
+    "scene": "track",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "신체",
+    "skill": "운동",
+    "secondary": "사회성",
+    "resultGood": "상대 스톤의 위치에 맞춰 전략을 조정했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "컬링 동아리 전략 대회",
+    "catalogStage64": "고등학교",
+    "arc": "v68-curl",
+    "gameFamily": "v68-curl",
+    "min": 0,
+    "min2": 0,
+    "category64": "미니게임"
+  },
+  {
+    "id": "v68-act-4-04",
+    "name": "동아리 프로젝트 사용성 평가",
+    "desc": "지능·기술",
+    "effects": {
+      "stat": {
+        "지능": 2
+      },
+      "skill": {
+        "기술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "지능",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "팀원의 사용 경험을 바탕으로 개선점을 찾았다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "동아리 프로젝트 사용성 평가",
+    "catalogStage64": "고등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-4-05",
+    "name": "후배에게 학습 자료 설명",
+    "desc": "사회성·소통",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "소통",
+    "secondary": "창의성",
+    "resultGood": "후배의 질문을 듣고 이해하기 쉽게 설명했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "후배에게 학습 자료 설명",
+    "catalogStage64": "고등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-4-06",
+    "name": "졸업 전시 기획 회의",
+    "desc": "창의성·예술",
+    "effects": {
+      "stat": {
+        "창의성": 2
+      },
+      "skill": {
+        "예술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "창의성",
+    "skill": "예술",
+    "secondary": "사회성",
+    "resultGood": "전시 주제와 작품 배치에 대해 의견을 나누었다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "졸업 전시 기획 회의",
+    "catalogStage64": "고등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-4-07",
+    "name": "가상 서비스 접근성 점검",
+    "desc": "손재주·기술",
+    "effects": {
+      "stat": {
+        "손재주": 2
+      },
+      "skill": {
+        "기술": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "손재주",
+    "skill": "기술",
+    "secondary": "사회성",
+    "resultGood": "글자 크기와 조작 방식의 불편함을 점검했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "가상 서비스 접근성 점검",
+    "catalogStage64": "고등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-4-08",
+    "name": "학급 토론 진행 맡기",
+    "desc": "매력·소통",
+    "effects": {
+      "stat": {
+        "매력": 2
+      },
+      "skill": {
+        "소통": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "매력",
+    "skill": "소통",
+    "secondary": "사회성",
+    "resultGood": "서로 다른 의견이 고르게 발표되도록 진행했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "학급 토론 진행 맡기",
+    "catalogStage64": "고등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  },
+  {
+    "id": "v68-act-4-09",
+    "name": "진로 탐색 인터뷰 정리",
+    "desc": "사회성·학습",
+    "effects": {
+      "stat": {
+        "사회성": 2
+      },
+      "skill": {
+        "학습": 1
+      },
+      "stress": -2
+    },
+    "scene": "classroom",
+    "stages": [
+      "고등학교"
+    ],
+    "stageActivity": true,
+    "ageMin": 0,
+    "primary": "사회성",
+    "skill": "학습",
+    "secondary": "창의성",
+    "resultGood": "다양한 진로의 이야기를 듣고 공통점과 차이점을 정리했다.",
+    "resultBad": "이번에는 계획한 만큼 진행되지 않았지만, 다음에 다시 시도할 경험을 얻었다.",
+    "topic64": "진로 탐색 인터뷰 정리",
+    "catalogStage64": "고등학교",
+    "min": 0,
+    "min2": 0,
+    "category64": "일상"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "syntheticBoards": 5000,
+  "duplicateGames": 0,
+  "repeatedWithin3": 0,
+  "repeatedGamePreviousBoard": 0,
+  "unexpectedShortBoards": 0,
+  "limitedPool": [
+    "rest",
+    "y"
+  ],
+  "adapter": {
+    "stable": true,
+    "historyOnce": true,
+    "reload": true,
+    "violations": 0,
+    "migrationDedup": true
+  },
+  "scope": "synthetic candidate pools and adapter stubs, not full browser gameplay"
+}

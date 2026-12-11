@@ -1,0 +1,7649 @@
+{
+  "environment": "Chromium script injection; localStorage mock; actual hosted navigation blocked",
+  "inventory": {
+    "legacyActivities": 474,
+    "legacyGames": 102,
+    "newGames": 96,
+    "newActivities": 900,
+    "engineFamilies": 24,
+    "stageCounts": {
+      "태아기": 50,
+      "영유아기": 120,
+      "초등학교": 180,
+      "중학교": 220,
+      "고등학교": 260,
+      "공통": 70
+    }
+  },
+  "registry": [
+    {
+      "id": "jump",
+      "name": "별빛 질주",
+      "help": "화면 탭 또는 스페이스로 점프! 별을 모으며 계절의 길을 달리세요. 공중에서 한 번 더 점프할 수 있어요.",
+      "stage": "기존·공통",
+      "family": "runner66",
+      "mechanic": null,
+      "play66": true,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "maze",
+      "name": "미로 탈출",
+      "help": "방향키로 출구까지 이동하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "treasure",
+      "name": "보물찾기",
+      "help": "빛나는 단서 위치를 기억한 뒤 숨겨진 보물 상자를 찾아보세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "stars",
+      "name": "별빛 슈팅",
+      "help": "이동하는 별을 클릭하거나 터치해 빛을 모으세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "rhythm",
+      "name": "리듬 연주",
+      "help": "음표가 판정선에 도착할 때 해당 건반을 누르세요. A/S/D/F 또는 터치.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "quiz",
+      "name": "두뇌 퀴즈",
+      "help": "문제를 읽고 정답을 선택하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "paint",
+      "name": "색채 공방",
+      "help": "왼쪽의 원본 도안을 보고 오른쪽 격자의 색을 맞추세요. 아래 팔레트로 색을 고릅니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "slide",
+      "name": "조각 퍼즐",
+      "help": "빈 칸에 붙은 숫자 조각을 클릭해 1부터 순서대로 정렬하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "catch",
+      "name": "바람의 수집가",
+      "help": "방향키 또는 좌우 버튼으로 바구니를 움직여 별과 열매를 모으세요. 회색 잎은 피하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "midterm",
+      "name": "중간고사 시험지",
+      "help": "국어·수학·과학·영어 문제를 풀어 답안지를 제출하세요. 학년과 난이도에 따라 문제가 달라집니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "finals",
+      "name": "기말고사 자료 분석",
+      "help": "표, 수열, 지문을 해석하는 응용 문제를 풀어 보세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "assessment",
+      "name": "학습 탐정",
+      "help": "설명에 맞는 개념 카드를 찾아 연결하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "relay",
+      "name": "바통을 이어라!",
+      "help": "움직이는 표시가 초록 구역에 들어올 때 바통 전달 버튼을 누르세요. 네 구간의 기록으로 팀의 순위가 결정됩니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "basket",
+      "name": "체육대회 바구니 투척",
+      "help": "바구니를 향해 방향과 세기를 맞추고 던지세요. 방향과 세기 두 단계의 타이밍이 중요합니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "cafe",
+      "name": "축제 카페 주문 폭주",
+      "help": "손님의 주문 순서대로 음료와 간식을 골라 전달하세요. 시간이 부족해지기 전에 주문을 처리하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "booth",
+      "name": "축제 부스 기획왕",
+      "help": "예산과 공간을 넘기지 않고 소품을 골라 목표 만족도를 달성하세요. 여러 조합이 가능합니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "stagecue",
+      "name": "무대 뒤 조명 감독",
+      "help": "잠깐 나타나는 조명 큐를 기억한 뒤 색깔 버튼을 순서대로 누르세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "phototrip",
+      "name": "현장체험 사진 빙고",
+      "help": "단서에 해당하는 물건을 사진판에서 찾아 표시하세요. 잘못된 물건을 고르면 감점됩니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "olympiadLogic",
+      "name": "올림피아드 논리 연구소",
+      "help": "조건을 읽고 가능한 해답을 찾아내세요. 국제 본선에는 더 어려운 문제도 나옵니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "audition",
+      "name": "실기 오디션 초견 연주",
+      "help": "악보에 적힌 계이름을 보고 대응하는 건반을 순서대로 누르세요. 한 번 틀려도 다음 음으로 넘어갑니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "lantern",
+      "name": "축제 등불 길 잇기",
+      "help": "반짝이는 출발점부터 상하좌우로만 이동해 번호 순서대로 등불을 연결하세요. 막힌 칸은 피하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-shape",
+      "name": "모양 나라",
+      "help": "같은 모양의 블록을 골라요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-color",
+      "name": "무지개 상자",
+      "help": "보이는 색과 같은 색을 골라요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-animal",
+      "name": "동물 친구",
+      "help": "울음소리와 어울리는 동물을 찾아요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-bubble",
+      "name": "비눗방울 톡톡",
+      "help": "비슷한 색의 비눗방울이 가까이 있을 때 터뜨리면 연쇄 폭발! 별 방울을 놓치지 말고 같은 색 연쇄 콤보를 노려요.",
+      "stage": "기존·공통",
+      "family": "bubble67",
+      "mechanic": null,
+      "play66": true,
+      "quality65": false,
+      "content64": false,
+      "updated": true
+    },
+    {
+      "id": "kid-tower",
+      "name": "차곡차곡 블록",
+      "help": "움직이는 블록이 가운데에 오면 쌓아요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-pairs",
+      "name": "쌍둥이 그림 카드",
+      "help": "카드 두 장씩 뒤집어 같은 그림의 짝을 찾아요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-sort",
+      "name": "과일 바구니",
+      "help": "과일과 채소를 각각의 바구니로 나눠요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-train",
+      "name": "색깔 기차",
+      "help": "잠깐 보이는 색깔 순서를 기억해 기차에 실어요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-peek",
+      "name": "숨바꼭질 인형",
+      "help": "인형이 숨었던 상자를 기억했다가 열어요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-step",
+      "name": "숫자 발자국",
+      "help": "숫자 발자국을 1부터 차례대로 밟아요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-math",
+      "name": "연산 달리기",
+      "help": "정확한 계산으로 달리기 기록을 올려요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-syllable",
+      "name": "단어 조립소",
+      "help": "힌트를 보고 흩어진 글자를 순서대로 이어 단어를 만들어요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-coins",
+      "name": "문구점 계산대",
+      "help": "동전을 골라 필요한 금액을 정확하게 맞춰요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-lights",
+      "name": "반짝 회로",
+      "help": "누르면 주변 전등도 바뀌어요. 모든 전등을 켜세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-compass",
+      "name": "나침반 지도",
+      "help": "방향 지시를 따라 정확한 칸으로 이동해요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-plane",
+      "name": "종이비행기 대회",
+      "help": "바람과 발사 힘을 맞춰 착륙 목표에 도착해요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-spelling",
+      "name": "받아쓰기 탐정",
+      "help": "뜻에 어울리는 올바른 단어 표기를 골라요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-science",
+      "name": "작은 과학관",
+      "help": "관찰한 단서를 보고 물체나 생물을 분류해요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-cross",
+      "name": "신호등 건너기",
+      "help": "화면의 보행 신호가 초록일 때만 한 칸씩 이동하세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "kid-fraction",
+      "name": "분수 저울",
+      "help": "두 분수의 크기를 비교해 저울을 맞춰요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "blockgarden",
+      "name": "정원 타일 공방",
+      "help": "오른쪽 블록을 고르고 정원에 배치하세요. 행·열이 가득 차면 꽃이 피며 사라져요. 회전으로 빈 공간을 활용하세요.",
+      "stage": "기존·공통",
+      "family": "blocks67",
+      "mechanic": null,
+      "play66": true,
+      "quality65": false,
+      "content64": false,
+      "updated": true
+    },
+    {
+      "id": "pond",
+      "name": "연못의 물결",
+      "help": "버튼을 누르고 있으면 원이 위로, 놓으면 아래로 이동합니다. 움직이는 물빛을 따라가며 게이지를 채우세요.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "signal12",
+      "name": "신호 복구실",
+      "help": "왼쪽 송신기부터 오른쪽 수신기까지 회로 조각을 눌러 회전하세요. 초록색 신호가 목적지까지 연결되면 복구 성공입니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "budget12",
+      "name": "작은 예산 설계실",
+      "help": "한정 예산 안에서 전력·안내·장식의 목표를 모두 충족하도록 필요한 물품을 고르세요. 예산을 아낄수록 높은 점수를 얻습니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "photo12",
+      "name": "순간을 담다",
+      "help": "화면을 움직여 카메라를 조준하세요. 스페이스·촬영 버튼으로 목표 새를 중앙에 잠시 유지해 초점을 맞추고 확대/축소로 구도를 조정하세요. 8장의 사진에 도전!",
+      "stage": "기존·공통",
+      "family": "camera67",
+      "mechanic": null,
+      "play66": true,
+      "quality65": false,
+      "content64": false,
+      "updated": true
+    },
+    {
+      "id": "route18",
+      "name": "동네 지도 탐험",
+      "help": "시작점부터 도서관·우체국·공원에 차례대로 방문하세요. 파란 길만 이동할 수 있고 이동 횟수를 아껴야 합니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "archive18",
+      "name": "기억 상자 복원",
+      "help": "잠깐 표시되는 기억 물건들의 순서를 기억하고 똑같이 배열하세요. 여러 라운드에서 실수가 적을수록 높은 점수입니다.",
+      "stage": "기존·공통",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-0",
+      "name": "가족의 자장가 순서",
+      "help": "표시되는 순서를 기억하고 그대로 선택하세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-1",
+      "name": "아기용품 찾기",
+      "help": "목표 이름과 일치하는 물건을 여러 칸 중 찾아내세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-2",
+      "name": "출생 앨범 짝 맞추기",
+      "help": "카드를 두 장씩 뒤집어 같은 짝을 모두 찾으세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-3",
+      "name": "가족 편지 정리",
+      "help": "번호가 숨겨진 카드를 단서대로 올바른 순서에 놓으세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-4",
+      "name": "아기방 통로 정리",
+      "help": "막힌 칸을 피해 시작점에서 목적지까지 이동하세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-5",
+      "name": "모빌 만들기",
+      "help": "움직이는 표시가 초록색 구간에 들어올 때 버튼을 누르세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-6",
+      "name": "태교책 분류",
+      "help": "카드의 분류 단서를 보고 알맞은 칸을 선택하세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-7",
+      "name": "아기방 소품 예산",
+      "help": "제한된 예산으로 가치가 높은 물품 조합을 고르세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-8",
+      "name": "가족 카드 무늬",
+      "help": "반복되는 규칙을 찾아 비어 있는 칸을 완성하세요. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-0-9",
+      "name": "출생 기념 사진",
+      "help": "움직이는 목표만 클릭하세요. 다른 물건을 누르면 감점됩니다. 보호자가 준비하는 가상의 놀이입니다. 출생 결과에 영향을 주지 않습니다.",
+      "stage": "태아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-0",
+      "name": "그림책 순서 놀이",
+      "help": "표시되는 순서를 기억하고 그대로 선택하세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-1",
+      "name": "장난감 숨바꼭질",
+      "help": "목표 이름과 일치하는 물건을 여러 칸 중 찾아내세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-2",
+      "name": "동물 그림 짝 찾기",
+      "help": "카드를 두 장씩 뒤집어 같은 짝을 모두 찾으세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-3",
+      "name": "블록 계단 쌓기",
+      "help": "번호가 숨겨진 카드를 단서대로 올바른 순서에 놓으세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-4",
+      "name": "장난감 기차 여행",
+      "help": "막힌 칸을 피해 시작점에서 목적지까지 이동하세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-5",
+      "name": "악기 딸랑딸랑",
+      "help": "움직이는 표시가 초록색 구간에 들어올 때 버튼을 누르세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-6",
+      "name": "놀이방 바구니 분류",
+      "help": "카드의 분류 단서를 보고 알맞은 칸을 선택하세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-7",
+      "name": "인형 소풍 가방",
+      "help": "제한된 예산으로 가치가 높은 물품 조합을 고르세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-8",
+      "name": "색종이 무늬 완성",
+      "help": "반복되는 규칙을 찾아 비어 있는 칸을 완성하세요.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-1-9",
+      "name": "비눗방울 따라잡기",
+      "help": "움직이는 목표만 클릭하세요. 다른 물건을 누르면 감점됩니다.",
+      "stage": "영유아기",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-0",
+      "name": "학급 방송 순서 기억",
+      "help": "표시되는 순서를 기억하고 그대로 선택하세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-1",
+      "name": "도서관 책 찾기",
+      "help": "목표 이름과 일치하는 물건을 여러 칸 중 찾아내세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-2",
+      "name": "생태 관찰 카드",
+      "help": "카드를 두 장씩 뒤집어 같은 짝을 모두 찾으세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-3",
+      "name": "과학 실험 기록 순서",
+      "help": "번호가 숨겨진 카드를 단서대로 올바른 순서에 놓으세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-4",
+      "name": "학교 탐험 지도",
+      "help": "막힌 칸을 피해 시작점에서 목적지까지 이동하세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-5",
+      "name": "줄넘기 기록 도전",
+      "help": "움직이는 표시가 초록색 구간에 들어올 때 버튼을 누르세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-6",
+      "name": "학급 분리수거",
+      "help": "카드의 분류 단서를 보고 알맞은 칸을 선택하세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-7",
+      "name": "학급 장터 운영",
+      "help": "제한된 예산으로 가치가 높은 물품 조합을 고르세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-8",
+      "name": "모자이크 벽화",
+      "help": "반복되는 규칙을 찾아 비어 있는 칸을 완성하세요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-2-9",
+      "name": "종이비행기 착지",
+      "help": "움직이는 목표만 클릭하세요. 다른 물건을 누르면 감점됩니다.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-0",
+      "name": "동아리 무대 순서",
+      "help": "표시되는 순서를 기억하고 그대로 선택하세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-1",
+      "name": "실험실 자료 검색",
+      "help": "목표 이름과 일치하는 물건을 여러 칸 중 찾아내세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-2",
+      "name": "역사 연표 짝 맞추기",
+      "help": "카드를 두 장씩 뒤집어 같은 짝을 모두 찾으세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-3",
+      "name": "수행평가 준비 순서",
+      "help": "번호가 숨겨진 카드를 단서대로 올바른 순서에 놓으세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-4",
+      "name": "교내 동아리 전달 임무",
+      "help": "막힌 칸을 피해 시작점에서 목적지까지 이동하세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-5",
+      "name": "합주 박자 맞추기",
+      "help": "움직이는 표시가 초록색 구간에 들어올 때 버튼을 누르세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-6",
+      "name": "방송부 장비 분류",
+      "help": "카드의 분류 단서를 보고 알맞은 칸을 선택하세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-7",
+      "name": "축제 부스 물품 계획",
+      "help": "제한된 예산으로 가치가 높은 물품 조합을 고르세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-8",
+      "name": "동아리 로고 패턴",
+      "help": "반복되는 규칙을 찾아 비어 있는 칸을 완성하세요.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-3-9",
+      "name": "체육대회 표적 경기",
+      "help": "움직이는 목표만 클릭하세요. 다른 물건을 누르면 감점됩니다.",
+      "stage": "중학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-0",
+      "name": "발표회 큐시트 기억",
+      "help": "표시되는 순서를 기억하고 그대로 선택하세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-1",
+      "name": "연구 자료 선별",
+      "help": "목표 이름과 일치하는 물건을 여러 칸 중 찾아내세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-2",
+      "name": "프로젝트 팀원 연결",
+      "help": "카드를 두 장씩 뒤집어 같은 짝을 모두 찾으세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-3",
+      "name": "진로 포트폴리오 구성",
+      "help": "번호가 숨겨진 카드를 단서대로 올바른 순서에 놓으세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-4",
+      "name": "학교 행사 동선 설계",
+      "help": "막힌 칸을 피해 시작점에서 목적지까지 이동하세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-5",
+      "name": "실기 공연 박자",
+      "help": "움직이는 표시가 초록색 구간에 들어올 때 버튼을 누르세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-6",
+      "name": "개발 프로젝트 분류",
+      "help": "카드의 분류 단서를 보고 알맞은 칸을 선택하세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-7",
+      "name": "모의 창업 예산 설계",
+      "help": "제한된 예산으로 가치가 높은 물품 조합을 고르세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-8",
+      "name": "전시 공간 패턴 디자인",
+      "help": "반복되는 규칙을 찾아 비어 있는 칸을 완성하세요.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "s22-4-9",
+      "name": "졸업 사진 프레이밍",
+      "help": "움직이는 목표만 클릭하세요. 다른 물건을 누르면 감점됩니다.",
+      "stage": "고등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "football30",
+      "name": "골키퍼의 반응",
+      "help": "좌우 버튼 또는 방향키로 골키퍼를 움직여 다가오는 공을 막으세요. 화면을 눌러 이동할 수도 있어요.",
+      "stage": "초등학교",
+      "family": null,
+      "mechanic": null,
+      "play66": false,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "fish30",
+      "name": "사계절 낚시",
+      "help": "누르고 있으면 초록 막대가 올라가고, 놓으면 내려와요. 물고기를 막대 안에 유지하면 잡을 수 있어요.",
+      "stage": "초등학교",
+      "family": "fish66",
+      "mechanic": null,
+      "play66": true,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "robot30",
+      "name": "작은 로봇 창고",
+      "help": "로봇을 움직여 상자를 표시된 자리까지 밀어 넣으세요. 상자는 한 번에 하나만 밀 수 있어요. 실수하면 U 또는 되돌리기로 복구할 수 있습니다.",
+      "stage": "중학교",
+      "family": "sokoban67",
+      "mechanic": null,
+      "play66": true,
+      "quality65": false,
+      "content64": false,
+      "updated": true
+    },
+    {
+      "id": "kitchen30",
+      "name": "우당탕탕 축제 주방",
+      "help": "방향키 또는 터치로 이동하고 스페이스·작업 버튼으로 재료를 집고, 조리하고, 주문을 전달하세요. 도우미가 완성된 음식을 운반해요.",
+      "stage": "고등학교",
+      "family": "kitchen66",
+      "mechanic": null,
+      "play66": true,
+      "quality65": false,
+      "content64": false,
+      "updated": false
+    },
+    {
+      "id": "x64-001",
+      "name": "별빛 오르골 공방",
+      "help": "톱니가 맞물리게 회전 방향을 연결 · 타일을 눌러 방향을 90°씩 회전하세요. 시작점에서 도착점까지 서로 연결되어야 합니다.",
+      "stage": "태아기",
+      "family": "rotation",
+      "mechanic": "gear",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-002",
+      "name": "가족의 이삿짐",
+      "help": "상자에 모든 짐을 겹치지 않게 넣어 보세요. 오른쪽 짐을 선택하거나 끌어 놓고, 회전 버튼으로 돌릴 수 있어요. 이미 넣은 짐은 그 조각을 다시 선택해 꺼낼 수 있습니다.",
+      "stage": "태아기",
+      "family": "packing67",
+      "mechanic": "pack",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-003",
+      "name": "기념 담요 제작소",
+      "help": "천 조각으로 대칭 무늬를 완성 · 색상 팔레트를 고른 뒤 격자를 채워 표시된 대칭 또는 목표 무늬를 완성하세요.",
+      "stage": "태아기",
+      "family": "pattern",
+      "mechanic": "pattern",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-004",
+      "name": "방 안의 작은 정원",
+      "help": "햇빛과 공간 조건에 맞게 화분 배치 · 요소를 골라 격자에 놓으세요. 표시된 자리 조건을 모두 만족시키세요.",
+      "stage": "태아기",
+      "family": "layout",
+      "mechanic": "layout",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-005",
+      "name": "계절 편지 공방",
+      "help": "편지의 주제와 장식을 조합 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "태아기",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-006",
+      "name": "가족의 하루 설계",
+      "help": "가족의 준비 시간과 휴식을 조율 · 시간표의 빈 슬롯에 과제를 넣으세요. 선행 작업 조건과 겹치지 않는 시간을 고려하세요.",
+      "stage": "태아기",
+      "family": "schedule",
+      "mechanic": "schedule",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-007",
+      "name": "풍선 배달부",
+      "help": "누르고 있으면 올라가고 놓으면 내려가요. 바람에 흔들리는 풍선을 리본 사이로 통과시켜 12개의 관문을 지나세요.",
+      "stage": "영유아기",
+      "family": "balloon67",
+      "mechanic": "flight",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-008",
+      "name": "자석 낚시 놀이터",
+      "help": "자석을 좌우로 움직인 뒤 터치하거나 작업 버튼으로 내리세요. 위에 표시된 색의 장난감을 먼저 건지면 콤보를 얻어요.",
+      "stage": "영유아기",
+      "family": "crane67",
+      "mechanic": "aim",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-009",
+      "name": "빗방울 음악회",
+      "help": "물방울이 아래 판정선에 도착할 때 해당 건반을 터치하거나 A S D F 키를 누르세요. 연속 성공으로 멜로디를 완성하세요.",
+      "stage": "영유아기",
+      "family": "rainbeat67",
+      "mechanic": "rhythm",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-010",
+      "name": "양말 짝꿍 세탁소",
+      "help": "무늬가 다른 양말을 지정 바구니로 분류 · 제시된 물건의 표시 규칙을 확인하여 알맞은 칸에 분류하세요.",
+      "stage": "영유아기",
+      "family": "sort",
+      "mechanic": "sort",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-011",
+      "name": "종이배의 모험",
+      "help": "물길 타일을 돌려 종이배를 항구까지 안내 · 타일을 눌러 방향을 90°씩 회전하세요. 시작점에서 도착점까지 서로 연결되어야 합니다.",
+      "stage": "영유아기",
+      "family": "rotation",
+      "mechanic": "flow",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-012",
+      "name": "모래성 건축가",
+      "help": "좌우로 움직이는 모래 블록을 알맞은 순간에 내려놓으세요. 아래 층과 겹치는 부분만 남아요. 정확하게 맞춰 별 장식을 얻고 높은 성을 쌓으세요.",
+      "stage": "영유아기",
+      "family": "sand67",
+      "mechanic": "stack",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-013",
+      "name": "작은 배달 로봇",
+      "help": "로봇 명령을 순서대로 배치하여 배달 · 방향 명령을 순서대로 입력한 뒤 실행하세요. 벽에 부딪히지 않고 모든 표식을 방문하세요.",
+      "stage": "영유아기",
+      "family": "command",
+      "mechanic": "command",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-014",
+      "name": "무지개 다리",
+      "help": "색상별 발판 규칙을 지키며 길을 연결 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "영유아기",
+      "family": "path",
+      "mechanic": "bridge",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-015",
+      "name": "반짝이는 동굴",
+      "help": "거울을 배치해 빛을 목표에 전달 · 타일을 눌러 방향을 90°씩 회전하세요. 시작점에서 도착점까지 서로 연결되어야 합니다.",
+      "stage": "영유아기",
+      "family": "rotation",
+      "mechanic": "beam",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-016",
+      "name": "동물 인형 극장",
+      "help": "인형극의 장면과 소품을 선택하여 이야기 구성 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "영유아기",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-017",
+      "name": "과일 합체 정원",
+      "help": "좌우로 움직여 과일을 놓으세요. 같은 과일이 부딪히면 합쳐집니다. 상자 밖으로 넘치지 않게 하세요.",
+      "stage": "영유아기",
+      "family": "merge66",
+      "mechanic": "tilt",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-018",
+      "name": "장난감 주차장",
+      "help": "차량은 앞뒤로만 이동할 수 있어요. 빨간 차를 오른쪽 출구로 빼내세요.",
+      "stage": "영유아기",
+      "family": "slide",
+      "mechanic": "slide",
+      "play66": false,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-019",
+      "name": "나비의 하루",
+      "help": "화면을 움직이거나 방향키로 나비를 조종하세요. 같은 색의 꽃을 연속 방문하면 콤보! 비구름을 피해 꽃가루를 모으세요.",
+      "stage": "영유아기",
+      "family": "butterfly67",
+      "mechanic": "collect",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-020",
+      "name": "구슬 미로 공방",
+      "help": "화면의 원하는 방향을 누르거나 방향키로 판을 기울여 구슬을 굴리세요. 별을 모두 모은 뒤 출구에 도착! 벽에 튕기므로 속도를 조절해야 해요.",
+      "stage": "영유아기",
+      "family": "marble67",
+      "mechanic": "maze",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-021",
+      "name": "미니 골프 탐험",
+      "help": "공을 뒤로 당겼다 놓아 발사! 방향키로 조준·힘 조절, 스페이스로 발사할 수도 있어요. 3개 홀을 완주하세요.",
+      "stage": "초등학교",
+      "family": "golf66",
+      "mechanic": "aim",
+      "play66": true,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-022",
+      "name": "피구 챔피언십",
+      "help": "화면 이동·방향키로 공을 피하세요. 스페이스·받기 버튼을 짧게 눌러 타이밍이 맞으면 공을 잡습니다. 12번의 공격을 버티거나 잡아내세요.",
+      "stage": "초등학교",
+      "family": "dodgeball67",
+      "mechanic": "dodge",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-023",
+      "name": "자전거 모험길",
+      "help": "왼쪽·오른쪽 키 또는 도로를 터치해 차선을 바꾸세요. 위쪽 키·가속 버튼으로 페달, 아래쪽 키로 감속. 별을 모으면서 장애물을 피하세요.",
+      "stage": "초등학교",
+      "family": "bike67",
+      "mechanic": "flight",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-024",
+      "name": "미니 볼링장",
+      "help": "공을 아래로 당겼다 놓아 굴리거나 방향키로 위치를 바꾸고 작업 버튼을 누르세요. 공과 핀이 실제 충돌하며 옆 핀도 쓰러뜨립니다. 3프레임, 프레임마다 최대 2회 투구.",
+      "stage": "초등학교",
+      "family": "bowling67",
+      "mechanic": "aim",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-025",
+      "name": "그림자 숨바꼭질",
+      "help": "방향키 또는 화면을 움직여 친구들의 시선을 피하세요. 책장 뒤에 숨어 별 5개를 모은 뒤 오른쪽 출구로 나가세요. 시야에 오래 머물면 발각돼요.",
+      "stage": "초등학교",
+      "family": "hide67",
+      "mechanic": "stealth",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-026",
+      "name": "도미노 연구소",
+      "help": "도미노를 놓고 방향을 지정한 뒤 시작점에서 연쇄 작동을 시험하세요. 모든 별을 지나 목표에 도달해야 합니다.",
+      "stage": "초등학교",
+      "family": "chain",
+      "mechanic": "flow",
+      "play66": false,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-027",
+      "name": "종이접기 공방",
+      "help": "종이의 대칭 구조에 맞춰 도안 완성 · 색상 팔레트를 고른 뒤 격자를 채워 표시된 대칭 또는 목표 무늬를 완성하세요.",
+      "stage": "초등학교",
+      "family": "pattern",
+      "mechanic": "pattern",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-028",
+      "name": "다리 건설 연구소",
+      "help": "하중 조건에 맞춰 지지대를 연결 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "초등학교",
+      "family": "path",
+      "mechanic": "bridge",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-029",
+      "name": "작은 기상 관측소",
+      "help": "관측 자료를 비교해 다음 가상 날씨 추론 · 공개된 조건을 조합해 네 가지 후보 중 유일하게 맞는 답을 고르세요.",
+      "stage": "초등학교",
+      "family": "deduce",
+      "mechanic": "deduce",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-030",
+      "name": "생태계 퍼즐",
+      "help": "생물과 환경 조건을 연결해 균형 맞추기 · 카드 사이에 필요한 연결을 추가하세요. 불필요한 연결은 다시 눌러 제거할 수 있습니다.",
+      "stage": "초등학교",
+      "family": "network",
+      "mechanic": "network",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-031",
+      "name": "우체국 배달 대작전",
+      "help": "제한 이동 횟수 안에 모든 배달처 방문 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "초등학교",
+      "family": "path",
+      "mechanic": "route",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-032",
+      "name": "교실 자리 배치",
+      "help": "학생의 요청과 서로의 관계를 고려해 좌석을 배치하세요. 조건마다 점수를 얻습니다.",
+      "stage": "초등학교",
+      "family": "layout",
+      "mechanic": "layout",
+      "play66": false,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-033",
+      "name": "만화책 작가",
+      "help": "장면과 대사를 골라 이야기 흐름 구성 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "초등학교",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-034",
+      "name": "작은 박물관 큐레이터",
+      "help": "전시품을 조건에 맞춰 전시장 배치 · 요소를 골라 격자에 놓으세요. 표시된 자리 조건을 모두 만족시키세요.",
+      "stage": "초등학교",
+      "family": "layout",
+      "mechanic": "layout",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-035",
+      "name": "보드게임 왕국",
+      "help": "빛나는 칸에 돌을 놓아 상대 돌을 사이에 끼우면 뒤집혀요. 모서리를 차지하고 마지막에 내 돌을 더 많이 남기세요.",
+      "stage": "초등학교",
+      "family": "reversi67",
+      "mechanic": "territory",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-036",
+      "name": "마법의 거울 퍼즐",
+      "help": "거울을 터치해 방향을 돌리세요. 실제 반사되는 빛이 오른쪽 수정에 닿도록 연결합니다. 여러 방을 밝혀 보세요.",
+      "stage": "초등학교",
+      "family": "mirrors67",
+      "mechanic": "beam",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-037",
+      "name": "학교 신문 제작",
+      "help": "제목·기사·사진을 편집 조건에 맞춰 구성 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "초등학교",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-038",
+      "name": "미니 오케스트라",
+      "help": "각 악기의 칸을 눌러 나만의 16박 멜로디를 만드세요. 재생 버튼으로 들어 보고 템포를 바꾸거나 저장할 수 있습니다. 정해진 정답은 없어요.",
+      "stage": "초등학교",
+      "family": "musiclab67",
+      "mechanic": "rhythm",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-039",
+      "name": "캠핑장 설계",
+      "help": "가상 시설의 간격과 동선을 설계 · 요소를 골라 격자에 놓으세요. 표시된 자리 조건을 모두 만족시키세요.",
+      "stage": "초등학교",
+      "family": "layout",
+      "mechanic": "layout",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-040",
+      "name": "장난감 공장",
+      "help": "벨트 위 장난감이 색칠대·조립대에 도착했을 때 원하는 색과 부품을 선택해요. 앞뒤 공정을 놓치지 않고 맞는 완제품을 만들어 보세요.",
+      "stage": "초등학교",
+      "family": "factory67",
+      "mechanic": "factory",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-041",
+      "name": "디저트 장식 대회",
+      "help": "색과 모양을 조합해 주문 조건 충족 · 색상 팔레트를 고른 뒤 격자를 채워 표시된 대칭 또는 목표 무늬를 완성하세요.",
+      "stage": "초등학교",
+      "family": "pattern",
+      "mechanic": "pattern",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-042",
+      "name": "비밀 암호 탐정",
+      "help": "기호의 규칙과 문서 단서를 비교해 암호 해석 · 공개된 조건을 조합해 네 가지 후보 중 유일하게 맞는 답을 고르세요.",
+      "stage": "초등학교",
+      "family": "deduce",
+      "mechanic": "deduce",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-043",
+      "name": "농구 자유투 리그",
+      "help": "공을 골대 반대 방향으로 당겨 놓으면 포물선으로 날아가요. 골대 위에서 내려오는 공만 득점! 방향키·스페이스도 지원해요.",
+      "stage": "중학교",
+      "family": "hoops67",
+      "mechanic": "aim",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-044",
+      "name": "탁구 랠리",
+      "help": "마우스·터치 또는 위아래 키로 라켓을 움직이세요. 공을 상대 코트 밖으로 보내 먼저 5점을 얻으세요.",
+      "stage": "중학교",
+      "family": "paddle66",
+      "mechanic": "dodge",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-045",
+      "name": "배구 팀워크",
+      "help": "NPC의 패스 타이밍에 맞춰 공 연결 · 강조된 음을 박자선이 중앙에 접근할 때 누르세요. 시간 완화 모드에서는 정확한 음 선택만 평가합니다.",
+      "stage": "중학교",
+      "family": "rhythm",
+      "mechanic": "rhythm",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-046",
+      "name": "육상 계주",
+      "help": "주자의 교대 구간과 페이스를 조절 · 각 주자의 구간에 페이스를 배분하고 교대하세요. 남은 에너지를 고려하세요.",
+      "stage": "중학교",
+      "family": "relay",
+      "mechanic": "relay",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-047",
+      "name": "가상 암벽 퍼즐",
+      "help": "화면의 발판과 연결 규칙에 따라 경로 선택 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "중학교",
+      "family": "path",
+      "mechanic": "bridge",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-048",
+      "name": "학교 보드게임 대회",
+      "help": "NPC와 자원을 배분하며 영역 경쟁 · 한 턴에 한 칸을 차지하세요. 상대 NPC도 한 칸씩 선택합니다. 표시된 보너스 칸을 활용하세요.",
+      "stage": "중학교",
+      "family": "territory",
+      "mechanic": "territory",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-049",
+      "name": "작은 출판사",
+      "help": "원고·삽화·교정·출간 일정을 조율 · 시간표의 빈 슬롯에 과제를 넣으세요. 선행 작업 조건과 겹치지 않는 시간을 고려하세요.",
+      "stage": "중학교",
+      "family": "schedule",
+      "mechanic": "schedule",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-050",
+      "name": "라디오 방송 제작",
+      "help": "정해진 방송 흐름에 맞춰 코너 편집 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "중학교",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-051",
+      "name": "학교 패션 디자인",
+      "help": "의상 색과 패턴을 조합해 디자인 · 색상 팔레트를 고른 뒤 격자를 채워 표시된 대칭 또는 목표 무늬를 완성하세요.",
+      "stage": "중학교",
+      "family": "pattern",
+      "mechanic": "pattern",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-052",
+      "name": "디지털 음악 믹싱",
+      "help": "트랙별 박자에 맞춰 소리 조합 · 강조된 음을 박자선이 중앙에 접근할 때 누르세요. 시간 완화 모드에서는 정확한 음 선택만 평가합니다.",
+      "stage": "중학교",
+      "family": "rhythm",
+      "mechanic": "rhythm",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-053",
+      "name": "영상 편집실",
+      "help": "서로 다른 장면을 편집 목적에 맞게 조합 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "중학교",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-054",
+      "name": "드론 지도 탐험",
+      "help": "화면 속 드론으로 지형을 탐색 · 방향 버튼으로 가상 이동체를 움직이세요. 장애물을 피하고 표식을 모아 도착하세요.",
+      "stage": "중학교",
+      "family": "flight",
+      "mechanic": "flight",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-055",
+      "name": "위성 사진 분석",
+      "help": "가상 지형의 특징을 비교해 목표 탐색 · 공개된 조건을 조합해 네 가지 후보 중 유일하게 맞는 답을 고르세요.",
+      "stage": "중학교",
+      "family": "deduce",
+      "mechanic": "deduce",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-056",
+      "name": "에너지 도시",
+      "help": "시간대별 수요를 발전과 배터리로 충족하세요. 저녁 피크를 대비하고 가상 운영비도 관리하세요.",
+      "stage": "중학교",
+      "family": "balance",
+      "mechanic": "balance",
+      "play66": false,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-057",
+      "name": "재활용 공장",
+      "help": "분리·가공·검사 공정을 관리 · 필요한 부품을 차례대로 작업하고 검사 단계까지 완료하세요. 주문마다 작업 순서가 다릅니다.",
+      "stage": "중학교",
+      "family": "factory",
+      "mechanic": "factory",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-058",
+      "name": "가상 천문 관측소",
+      "help": "이동하는 가상 천체를 관측해 목록 완성 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "중학교",
+      "family": "path",
+      "mechanic": "collect",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-059",
+      "name": "학교 모의 선거 기획",
+      "help": "가상 학생 행사에서 장소와 발표 순서를 조율 · 시간표의 빈 슬롯에 과제를 넣으세요. 선행 작업 조건과 겹치지 않는 시간을 고려하세요.",
+      "stage": "중학교",
+      "family": "schedule",
+      "mechanic": "schedule",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-060",
+      "name": "언어의 비밀",
+      "help": "단어와 기호 규칙으로 알맞은 문장을 추론 · 공개된 조건을 조합해 네 가지 후보 중 유일하게 맞는 답을 고르세요.",
+      "stage": "중학교",
+      "family": "deduce",
+      "mechanic": "deduce",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-061",
+      "name": "도서관 운영실",
+      "help": "대출 요청과 도서 재고를 관리 · 요청을 확인하고 재고에서 알맞은 품목을 제공하세요. 부족하면 가상 자금으로 입고하세요.",
+      "stage": "중학교",
+      "family": "manage",
+      "mechanic": "manage",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-062",
+      "name": "친구의 생일 준비",
+      "help": "친구 취향과 행사 예산에 맞게 물품 선택 · 예산 안에서 요청 조건을 만족시키는 항목을 골라 제출하세요.",
+      "stage": "중학교",
+      "family": "budget",
+      "mechanic": "budget",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-063",
+      "name": "미니 철도 도시",
+      "help": "여러 열차의 시간표와 역을 조정 · 시간표의 빈 슬롯에 과제를 넣으세요. 선행 작업 조건과 겹치지 않는 시간을 고려하세요.",
+      "stage": "중학교",
+      "family": "schedule",
+      "mechanic": "schedule",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-064",
+      "name": "인형 애니메이션 제작",
+      "help": "인형 자세를 선택해 자연스러운 프레임 흐름 구성 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "중학교",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-065",
+      "name": "알고리즘 챌린지",
+      "help": "인접 원소를 비교하거나 교환해 오름차순으로 정렬하세요. 정렬이 끝나면 검사하고 다음 단계로 넘어갑니다.",
+      "stage": "고등학교",
+      "family": "sort",
+      "mechanic": "sort",
+      "play66": false,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-066",
+      "name": "디버깅 연구실",
+      "help": "프로그램의 잘못된 연산을 고쳐 여러 테스트 입력에서 원하는 결과가 나오도록 하세요.",
+      "stage": "고등학교",
+      "family": "logic",
+      "mechanic": "command",
+      "play66": false,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-067",
+      "name": "데이터베이스 설계",
+      "help": "필드 관계를 연결해 자료 조회 조건 충족 · 카드 사이에 필요한 연결을 추가하세요. 불필요한 연결은 다시 눌러 제거할 수 있습니다.",
+      "stage": "고등학교",
+      "family": "network",
+      "mechanic": "network",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-068",
+      "name": "네트워크 관제실",
+      "help": "가상 데이터의 전송 경로를 효율화 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "고등학교",
+      "family": "path",
+      "mechanic": "route",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-069",
+      "name": "사용자 인터페이스 디자인",
+      "help": "기능과 접근성 조건에 맞게 화면 요소 배치 · 요소를 골라 격자에 놓으세요. 표시된 자리 조건을 모두 만족시키세요.",
+      "stage": "고등학교",
+      "family": "layout",
+      "mechanic": "layout",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-070",
+      "name": "게임 레벨 디자이너",
+      "help": "제한된 블록으로 점프맵을 직접 만들고 캐릭터를 움직여 시험하세요. 별을 모두 얻고 깃발에 도착하세요.",
+      "stage": "고등학교",
+      "family": "path",
+      "mechanic": "maze",
+      "play66": false,
+      "quality65": true,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-071",
+      "name": "물류센터 매니저",
+      "help": "가상 주문과 재고를 시간 안에 처리 · 요청을 확인하고 재고에서 알맞은 품목을 제공하세요. 부족하면 가상 자금으로 입고하세요.",
+      "stage": "고등학교",
+      "family": "manage",
+      "mechanic": "manage",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-072",
+      "name": "영화제 감독",
+      "help": "가상 제작 예산으로 장면과 제작 자원 배분 · 예산 안에서 요청 조건을 만족시키는 항목을 골라 제출하세요.",
+      "stage": "고등학교",
+      "family": "budget",
+      "mechanic": "budget",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-073",
+      "name": "모의 연구 발표",
+      "help": "연구 목적·방법·결과·한계를 구성 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "고등학교",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-074",
+      "name": "과학 데이터 실험실",
+      "help": "가상 실험 자료에서 변수와 결과 비교 · 공개된 조건을 조합해 네 가지 후보 중 유일하게 맞는 답을 고르세요.",
+      "stage": "고등학교",
+      "family": "deduce",
+      "mechanic": "deduce",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-075",
+      "name": "전자회로 퍼즐",
+      "help": "가상 회로 블록을 연결해 출력 경로 완성 · 타일을 눌러 방향을 90°씩 회전하세요. 시작점에서 도착점까지 서로 연결되어야 합니다.",
+      "stage": "고등학교",
+      "family": "rotation",
+      "mechanic": "flow",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-076",
+      "name": "친환경 건축 설계",
+      "help": "빛과 공간·시설 조건에 맞춰 가상 건축 설계 · 요소를 골라 격자에 놓으세요. 표시된 자리 조건을 모두 만족시키세요.",
+      "stage": "고등학교",
+      "family": "layout",
+      "mechanic": "layout",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-077",
+      "name": "도시 버스 운영",
+      "help": "승객 수요와 제한된 운행으로 경로 구성 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "고등학교",
+      "family": "path",
+      "mechanic": "route",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-078",
+      "name": "미래 농장 연구소",
+      "help": "가상 온실의 물·빛·온도 자원을 조절 · 자원별 배분을 조절해 각 수요를 충족하세요. 총량은 제한되어 있습니다.",
+      "stage": "고등학교",
+      "family": "balance",
+      "mechanic": "balance",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-079",
+      "name": "국제 문화 축제",
+      "help": "여러 전시와 공연 시간표 조율 · 시간표의 빈 슬롯에 과제를 넣으세요. 선행 작업 조건과 겹치지 않는 시간을 고려하세요.",
+      "stage": "고등학교",
+      "family": "schedule",
+      "mechanic": "schedule",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-080",
+      "name": "테마파크 설계",
+      "help": "놀이시설과 동선을 조건에 맞게 배치 · 요소를 골라 격자에 놓으세요. 표시된 자리 조건을 모두 만족시키세요.",
+      "stage": "고등학교",
+      "family": "layout",
+      "mechanic": "layout",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-081",
+      "name": "과학관 전시 기획",
+      "help": "전시의 체험 흐름과 설명 순서를 구성 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "고등학교",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-082",
+      "name": "모의 협상 프로젝트",
+      "help": "여러 NPC 요구와 공동 예산을 조율 · 예산 안에서 요청 조건을 만족시키는 항목을 골라 제출하세요.",
+      "stage": "고등학교",
+      "family": "budget",
+      "mechanic": "budget",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-083",
+      "name": "e스포츠 전략 리그",
+      "help": "가상 팀의 영역과 자원 전략 조정 · 한 턴에 한 칸을 차지하세요. 상대 NPC도 한 칸씩 선택합니다. 표시된 보너스 칸을 활용하세요.",
+      "stage": "고등학교",
+      "family": "territory",
+      "mechanic": "territory",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-084",
+      "name": "졸업 앨범 편집",
+      "help": "추억 페이지의 사진과 장식을 배열 · 색상 팔레트를 고른 뒤 격자를 채워 표시된 대칭 또는 목표 무늬를 완성하세요.",
+      "stage": "고등학교",
+      "family": "pattern",
+      "mechanic": "pattern",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-085",
+      "name": "음악 프로듀서",
+      "help": "악기별 리듬과 멜로디를 조합 · 강조된 음을 박자선이 중앙에 접근할 때 누르세요. 시간 완화 모드에서는 정확한 음 선택만 평가합니다.",
+      "stage": "고등학교",
+      "family": "rhythm",
+      "mechanic": "rhythm",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-086",
+      "name": "대학교 체험 프로젝트",
+      "help": "가상 학과 과제의 공정과 역할을 배치 · 필요한 부품을 차례대로 작업하고 검사 단계까지 완료하세요. 주문마다 작업 순서가 다릅니다.",
+      "stage": "고등학교",
+      "family": "factory",
+      "mechanic": "factory",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-087",
+      "name": "사계절 미니 기차",
+      "help": "분기점 ①②③을 터치해 선로를 바꿔요. 각 기차의 색에 맞는 역으로 보내세요. 기차가 분기점을 통과하는 순간의 선로가 적용돼요.",
+      "stage": "공통",
+      "family": "rail67",
+      "mechanic": "flow",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-088",
+      "name": "눈송이 공방",
+      "help": "눈송이의 대칭 무늬 구성 · 색상 팔레트를 고른 뒤 격자를 채워 표시된 대칭 또는 목표 무늬를 완성하세요.",
+      "stage": "공통",
+      "family": "pattern",
+      "mechanic": "pattern",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-089",
+      "name": "계절 스포츠 리그",
+      "help": "여러 가상 종목의 페이스와 교대 관리 · 각 주자의 구간에 페이스를 배분하고 교대하세요. 남은 에너지를 고려하세요.",
+      "stage": "공통",
+      "family": "relay",
+      "mechanic": "relay",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-090",
+      "name": "추억 속 보물 지도",
+      "help": "과거 추억의 장소를 순서대로 방문 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "공통",
+      "family": "path",
+      "mechanic": "route",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-091",
+      "name": "가족 보드게임의 밤",
+      "help": "가족 NPC와 가상 영역 확보 경쟁 · 한 턴에 한 칸을 차지하세요. 상대 NPC도 한 칸씩 선택합니다. 표시된 보너스 칸을 활용하세요.",
+      "stage": "공통",
+      "family": "territory",
+      "mechanic": "territory",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-092",
+      "name": "반려동물 놀이터",
+      "help": "화면을 움직여 장난감을 옮기면 강아지가 따라옵니다. 표시된 순서의 깃발에 도착하고 터널은 왼쪽에서 오른쪽으로, 휴식 지점에서는 잠시 기다려 주세요. 천천히 기다려 주는 것도 전략이에요.",
+      "stage": "공통",
+      "family": "pet67",
+      "mechanic": "manage",
+      "play66": true,
+      "quality65": false,
+      "content64": true,
+      "updated": true
+    },
+    {
+      "id": "x64-093",
+      "name": "작은 목공 공방",
+      "help": "가상 목재 블록을 도안에 맞게 배치 · 서로 다른 크기의 물건을 선택하고 빈 격자에 놓으세요. 겹치거나 범위를 벗어나면 놓을 수 없습니다.",
+      "stage": "공통",
+      "family": "packing",
+      "mechanic": "pack",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-094",
+      "name": "계절 빛의 축제",
+      "help": "조명 경로를 연결해 축제 공간 밝히기 · 타일을 눌러 방향을 90°씩 회전하세요. 시작점에서 도착점까지 서로 연결되어야 합니다.",
+      "stage": "공통",
+      "family": "rotation",
+      "mechanic": "beam",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-095",
+      "name": "나만의 이야기책",
+      "help": "주제에 맞게 장면과 이야기 순서를 구성 · 내용 카드를 골라 요청된 흐름에 맞는 순서로 배치하세요.",
+      "stage": "공통",
+      "family": "compose",
+      "mechanic": "compose",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    },
+    {
+      "id": "x64-096",
+      "name": "계절 배달 모험",
+      "help": "계절별 길과 배달 목적지 탐색 · 인접한 칸을 눌러 이동하세요. 지정된 표식을 모두 지나 도착점에 도달하세요.",
+      "stage": "공통",
+      "family": "path",
+      "mechanic": "route",
+      "play66": false,
+      "quality65": false,
+      "content64": true,
+      "updated": false
+    }
+  ],
+  "all_launch": [
+    {
+      "id": "jump",
+      "ok": true
+    },
+    {
+      "id": "maze",
+      "ok": true
+    },
+    {
+      "id": "treasure",
+      "ok": true
+    },
+    {
+      "id": "stars",
+      "ok": true
+    },
+    {
+      "id": "rhythm",
+      "ok": true
+    },
+    {
+      "id": "quiz",
+      "ok": true
+    },
+    {
+      "id": "paint",
+      "ok": true
+    },
+    {
+      "id": "slide",
+      "ok": true
+    },
+    {
+      "id": "catch",
+      "ok": true
+    },
+    {
+      "id": "midterm",
+      "ok": true
+    },
+    {
+      "id": "finals",
+      "ok": true
+    },
+    {
+      "id": "assessment",
+      "ok": true
+    },
+    {
+      "id": "relay",
+      "ok": true
+    },
+    {
+      "id": "basket",
+      "ok": true
+    },
+    {
+      "id": "cafe",
+      "ok": true
+    },
+    {
+      "id": "booth",
+      "ok": true
+    },
+    {
+      "id": "stagecue",
+      "ok": true
+    },
+    {
+      "id": "phototrip",
+      "ok": true
+    },
+    {
+      "id": "olympiadLogic",
+      "ok": true
+    },
+    {
+      "id": "audition",
+      "ok": true
+    },
+    {
+      "id": "lantern",
+      "ok": true
+    },
+    {
+      "id": "kid-shape",
+      "ok": true
+    },
+    {
+      "id": "kid-color",
+      "ok": true
+    },
+    {
+      "id": "kid-animal",
+      "ok": true
+    },
+    {
+      "id": "kid-bubble",
+      "ok": true
+    },
+    {
+      "id": "kid-tower",
+      "ok": true
+    },
+    {
+      "id": "kid-pairs",
+      "ok": true
+    },
+    {
+      "id": "kid-sort",
+      "ok": true
+    },
+    {
+      "id": "kid-train",
+      "ok": true
+    },
+    {
+      "id": "kid-peek",
+      "ok": true
+    },
+    {
+      "id": "kid-step",
+      "ok": true
+    },
+    {
+      "id": "kid-math",
+      "ok": true
+    },
+    {
+      "id": "kid-syllable",
+      "ok": true
+    },
+    {
+      "id": "kid-coins",
+      "ok": true
+    },
+    {
+      "id": "kid-lights",
+      "ok": true
+    },
+    {
+      "id": "kid-compass",
+      "ok": true
+    },
+    {
+      "id": "kid-plane",
+      "ok": true
+    },
+    {
+      "id": "kid-spelling",
+      "ok": true
+    },
+    {
+      "id": "kid-science",
+      "ok": true
+    },
+    {
+      "id": "kid-cross",
+      "ok": true
+    },
+    {
+      "id": "kid-fraction",
+      "ok": true
+    },
+    {
+      "id": "blockgarden",
+      "ok": true
+    },
+    {
+      "id": "pond",
+      "ok": true
+    },
+    {
+      "id": "signal12",
+      "ok": true
+    },
+    {
+      "id": "budget12",
+      "ok": true
+    },
+    {
+      "id": "photo12",
+      "ok": true
+    },
+    {
+      "id": "route18",
+      "ok": true
+    },
+    {
+      "id": "archive18",
+      "ok": true
+    },
+    {
+      "id": "s22-0-0",
+      "ok": true
+    },
+    {
+      "id": "s22-0-1",
+      "ok": true
+    },
+    {
+      "id": "s22-0-2",
+      "ok": true
+    },
+    {
+      "id": "s22-0-3",
+      "ok": true
+    },
+    {
+      "id": "s22-0-4",
+      "ok": true
+    },
+    {
+      "id": "s22-0-5",
+      "ok": true
+    },
+    {
+      "id": "s22-0-6",
+      "ok": true
+    },
+    {
+      "id": "s22-0-7",
+      "ok": true
+    },
+    {
+      "id": "s22-0-8",
+      "ok": true
+    },
+    {
+      "id": "s22-0-9",
+      "ok": true
+    },
+    {
+      "id": "s22-1-0",
+      "ok": true
+    },
+    {
+      "id": "s22-1-1",
+      "ok": true
+    },
+    {
+      "id": "s22-1-2",
+      "ok": true
+    },
+    {
+      "id": "s22-1-3",
+      "ok": true
+    },
+    {
+      "id": "s22-1-4",
+      "ok": true
+    },
+    {
+      "id": "s22-1-5",
+      "ok": true
+    },
+    {
+      "id": "s22-1-6",
+      "ok": true
+    },
+    {
+      "id": "s22-1-7",
+      "ok": true
+    },
+    {
+      "id": "s22-1-8",
+      "ok": true
+    },
+    {
+      "id": "s22-1-9",
+      "ok": true
+    },
+    {
+      "id": "s22-2-0",
+      "ok": true
+    },
+    {
+      "id": "s22-2-1",
+      "ok": true
+    },
+    {
+      "id": "s22-2-2",
+      "ok": true
+    },
+    {
+      "id": "s22-2-3",
+      "ok": true
+    },
+    {
+      "id": "s22-2-4",
+      "ok": true
+    },
+    {
+      "id": "s22-2-5",
+      "ok": true
+    },
+    {
+      "id": "s22-2-6",
+      "ok": true
+    },
+    {
+      "id": "s22-2-7",
+      "ok": true
+    },
+    {
+      "id": "s22-2-8",
+      "ok": true
+    },
+    {
+      "id": "s22-2-9",
+      "ok": true
+    },
+    {
+      "id": "s22-3-0",
+      "ok": true
+    },
+    {
+      "id": "s22-3-1",
+      "ok": true
+    },
+    {
+      "id": "s22-3-2",
+      "ok": true
+    },
+    {
+      "id": "s22-3-3",
+      "ok": true
+    },
+    {
+      "id": "s22-3-4",
+      "ok": true
+    },
+    {
+      "id": "s22-3-5",
+      "ok": true
+    },
+    {
+      "id": "s22-3-6",
+      "ok": true
+    },
+    {
+      "id": "s22-3-7",
+      "ok": true
+    },
+    {
+      "id": "s22-3-8",
+      "ok": true
+    },
+    {
+      "id": "s22-3-9",
+      "ok": true
+    },
+    {
+      "id": "s22-4-0",
+      "ok": true
+    },
+    {
+      "id": "s22-4-1",
+      "ok": true
+    },
+    {
+      "id": "s22-4-2",
+      "ok": true
+    },
+    {
+      "id": "s22-4-3",
+      "ok": true
+    },
+    {
+      "id": "s22-4-4",
+      "ok": true
+    },
+    {
+      "id": "s22-4-5",
+      "ok": true
+    },
+    {
+      "id": "s22-4-6",
+      "ok": true
+    },
+    {
+      "id": "s22-4-7",
+      "ok": true
+    },
+    {
+      "id": "s22-4-8",
+      "ok": true
+    },
+    {
+      "id": "s22-4-9",
+      "ok": true
+    },
+    {
+      "id": "football30",
+      "ok": true
+    },
+    {
+      "id": "fish30",
+      "ok": true
+    },
+    {
+      "id": "robot30",
+      "ok": true
+    },
+    {
+      "id": "kitchen30",
+      "ok": true
+    },
+    {
+      "id": "x64-001",
+      "ok": true
+    },
+    {
+      "id": "x64-002",
+      "ok": true
+    },
+    {
+      "id": "x64-003",
+      "ok": true
+    },
+    {
+      "id": "x64-004",
+      "ok": true
+    },
+    {
+      "id": "x64-005",
+      "ok": true
+    },
+    {
+      "id": "x64-006",
+      "ok": true
+    },
+    {
+      "id": "x64-007",
+      "ok": true
+    },
+    {
+      "id": "x64-008",
+      "ok": true
+    },
+    {
+      "id": "x64-009",
+      "ok": true
+    },
+    {
+      "id": "x64-010",
+      "ok": true
+    },
+    {
+      "id": "x64-011",
+      "ok": true
+    },
+    {
+      "id": "x64-012",
+      "ok": true
+    },
+    {
+      "id": "x64-013",
+      "ok": true
+    },
+    {
+      "id": "x64-014",
+      "ok": true
+    },
+    {
+      "id": "x64-015",
+      "ok": true
+    },
+    {
+      "id": "x64-016",
+      "ok": true
+    },
+    {
+      "id": "x64-017",
+      "ok": true
+    },
+    {
+      "id": "x64-018",
+      "ok": true
+    },
+    {
+      "id": "x64-019",
+      "ok": true
+    },
+    {
+      "id": "x64-020",
+      "ok": true
+    },
+    {
+      "id": "x64-021",
+      "ok": true
+    },
+    {
+      "id": "x64-022",
+      "ok": true
+    },
+    {
+      "id": "x64-023",
+      "ok": true
+    },
+    {
+      "id": "x64-024",
+      "ok": true
+    },
+    {
+      "id": "x64-025",
+      "ok": true
+    },
+    {
+      "id": "x64-026",
+      "ok": true
+    },
+    {
+      "id": "x64-027",
+      "ok": true
+    },
+    {
+      "id": "x64-028",
+      "ok": true
+    },
+    {
+      "id": "x64-029",
+      "ok": true
+    },
+    {
+      "id": "x64-030",
+      "ok": true
+    },
+    {
+      "id": "x64-031",
+      "ok": true
+    },
+    {
+      "id": "x64-032",
+      "ok": true
+    },
+    {
+      "id": "x64-033",
+      "ok": true
+    },
+    {
+      "id": "x64-034",
+      "ok": true
+    },
+    {
+      "id": "x64-035",
+      "ok": true
+    },
+    {
+      "id": "x64-036",
+      "ok": true
+    },
+    {
+      "id": "x64-037",
+      "ok": true
+    },
+    {
+      "id": "x64-038",
+      "ok": true
+    },
+    {
+      "id": "x64-039",
+      "ok": true
+    },
+    {
+      "id": "x64-040",
+      "ok": true
+    },
+    {
+      "id": "x64-041",
+      "ok": true
+    },
+    {
+      "id": "x64-042",
+      "ok": true
+    },
+    {
+      "id": "x64-043",
+      "ok": true
+    },
+    {
+      "id": "x64-044",
+      "ok": true
+    },
+    {
+      "id": "x64-045",
+      "ok": true
+    },
+    {
+      "id": "x64-046",
+      "ok": true
+    },
+    {
+      "id": "x64-047",
+      "ok": true
+    },
+    {
+      "id": "x64-048",
+      "ok": true
+    },
+    {
+      "id": "x64-049",
+      "ok": true
+    },
+    {
+      "id": "x64-050",
+      "ok": true
+    },
+    {
+      "id": "x64-051",
+      "ok": true
+    },
+    {
+      "id": "x64-052",
+      "ok": true
+    },
+    {
+      "id": "x64-053",
+      "ok": true
+    },
+    {
+      "id": "x64-054",
+      "ok": true
+    },
+    {
+      "id": "x64-055",
+      "ok": true
+    },
+    {
+      "id": "x64-056",
+      "ok": true
+    },
+    {
+      "id": "x64-057",
+      "ok": true
+    },
+    {
+      "id": "x64-058",
+      "ok": true
+    },
+    {
+      "id": "x64-059",
+      "ok": true
+    },
+    {
+      "id": "x64-060",
+      "ok": true
+    },
+    {
+      "id": "x64-061",
+      "ok": true
+    },
+    {
+      "id": "x64-062",
+      "ok": true
+    },
+    {
+      "id": "x64-063",
+      "ok": true
+    },
+    {
+      "id": "x64-064",
+      "ok": true
+    },
+    {
+      "id": "x64-065",
+      "ok": true
+    },
+    {
+      "id": "x64-066",
+      "ok": true
+    },
+    {
+      "id": "x64-067",
+      "ok": true
+    },
+    {
+      "id": "x64-068",
+      "ok": true
+    },
+    {
+      "id": "x64-069",
+      "ok": true
+    },
+    {
+      "id": "x64-070",
+      "ok": true
+    },
+    {
+      "id": "x64-071",
+      "ok": true
+    },
+    {
+      "id": "x64-072",
+      "ok": true
+    },
+    {
+      "id": "x64-073",
+      "ok": true
+    },
+    {
+      "id": "x64-074",
+      "ok": true
+    },
+    {
+      "id": "x64-075",
+      "ok": true
+    },
+    {
+      "id": "x64-076",
+      "ok": true
+    },
+    {
+      "id": "x64-077",
+      "ok": true
+    },
+    {
+      "id": "x64-078",
+      "ok": true
+    },
+    {
+      "id": "x64-079",
+      "ok": true
+    },
+    {
+      "id": "x64-080",
+      "ok": true
+    },
+    {
+      "id": "x64-081",
+      "ok": true
+    },
+    {
+      "id": "x64-082",
+      "ok": true
+    },
+    {
+      "id": "x64-083",
+      "ok": true
+    },
+    {
+      "id": "x64-084",
+      "ok": true
+    },
+    {
+      "id": "x64-085",
+      "ok": true
+    },
+    {
+      "id": "x64-086",
+      "ok": true
+    },
+    {
+      "id": "x64-087",
+      "ok": true
+    },
+    {
+      "id": "x64-088",
+      "ok": true
+    },
+    {
+      "id": "x64-089",
+      "ok": true
+    },
+    {
+      "id": "x64-090",
+      "ok": true
+    },
+    {
+      "id": "x64-091",
+      "ok": true
+    },
+    {
+      "id": "x64-092",
+      "ok": true
+    },
+    {
+      "id": "x64-093",
+      "ok": true
+    },
+    {
+      "id": "x64-094",
+      "ok": true
+    },
+    {
+      "id": "x64-095",
+      "ok": true
+    },
+    {
+      "id": "x64-096",
+      "ok": true
+    }
+  ],
+  "ui": [
+    {
+      "id": "x64-007",
+      "difficulty": 0,
+      "control": false,
+      "pause": true,
+      "result": {
+        "score": 6,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-007",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 6,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-007",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 6,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-008",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-008",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-008",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-009",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 4,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-009",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-009",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-012",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 9,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-012",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 7,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-012",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 6,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-019",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-019",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-019",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-023",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 1,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-023",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 1,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-023",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 1,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-022",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 15,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-022",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 15,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-022",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 15,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-024",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-024",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-024",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-043",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-043",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-043",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-035",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 58,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-035",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 58,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-035",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 58,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-036",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-036",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-036",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-087",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-087",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-087",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "photo12",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "photo12",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "photo12",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "kid-bubble",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 4,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "kid-bubble",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 4,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "kid-bubble",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 4,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "blockgarden",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 2,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "blockgarden",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 2,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "blockgarden",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 2,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-020",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-020",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-020",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-002",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 10,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-002",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 8,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-002",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 10,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-025",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-025",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-025",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-040",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-040",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-040",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-092",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-092",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 14,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-092",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "robot30",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "robot30",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "robot30",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-038",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 10,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-038",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 10,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-038",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 10,
+        "difficulty": 2,
+        "auto": false
+      }
+    }
+  ],
+  "practice": {
+    "unchanged": true,
+    "recorded": true
+  },
+  "featured": 28,
+  "mobile": {
+    "canvasWidth": 334,
+    "withinViewport": true,
+    "documentWidth": 390
+  },
+  "errors": [],
+  "balloonRetry": {
+    "state": {
+      "y": 132.91846135129745,
+      "vy": -156.72892195550384,
+      "held": true
+    },
+    "control": true,
+    "result": {
+      "score": 6,
+      "difficulty": 0,
+      "auto": false
+    },
+    "errors": [],
+    "note": "Initial fixed 260ms check compared position to initial spawn; retest held pointer for 700ms and checked actual upward velocity."
+  },
+  "assetsUnchanged": true,
+  "modelRepeated": {
+    "runs": 330,
+    "terminatedOrCreativeManual": 330,
+    "scoreAtLeast80": 318,
+    "details": [
+      {
+        "id": "x64-007",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 34.9,
+        "details": {
+          "passed": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-007",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 30.2,
+        "details": {
+          "passed": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-007",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 26.6,
+        "details": {
+          "passed": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-008",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 20.8,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-008",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 19.7,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-008",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 26.1,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-009",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.9,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-009",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 22.4,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-009",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.3,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-012",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 10
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-012",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-012",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 14
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-019",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 26.3,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-019",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 38.6,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-019",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 43,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-023",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-023",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-023",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-022",
+        "d": 0,
+        "done": true,
+        "score": 87,
+        "time": 27.8,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-022",
+        "d": 1,
+        "done": true,
+        "score": 87,
+        "time": 24.2,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-022",
+        "d": 2,
+        "done": true,
+        "score": 87,
+        "time": 20.2,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-024",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 5.9,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-024",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 7.9,
+        "details": {
+          "shots": 2,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-024",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "shots": 2,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-043",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-043",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-043",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-035",
+        "d": 0,
+        "done": true,
+        "score": 95,
+        "time": 15.4,
+        "details": {
+          "board": 27
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-035",
+        "d": 1,
+        "done": true,
+        "score": 40,
+        "time": 15.4,
+        "details": {
+          "board": 16
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-035",
+        "d": 2,
+        "done": true,
+        "score": 65,
+        "time": 15.4,
+        "details": {
+          "board": 21
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-036",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 1.6,
+        "details": {
+          "round": 2
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-036",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 2.4,
+        "details": {
+          "round": 3
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-036",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.3,
+        "details": {
+          "round": 4
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-087",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 39.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-087",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 34.3,
+        "details": {
+          "good": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-087",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 28.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "photo12",
+        "d": 0,
+        "done": true,
+        "score": 96,
+        "time": 12,
+        "details": {
+          "shots": 8,
+          "points": 771.297120510297
+        },
+        "seed": 1
+      },
+      {
+        "id": "photo12",
+        "d": 1,
+        "done": true,
+        "score": 96,
+        "time": 14.2,
+        "details": {
+          "shots": 8,
+          "points": 769.5923226062496
+        },
+        "seed": 1
+      },
+      {
+        "id": "photo12",
+        "d": 2,
+        "done": true,
+        "score": 90,
+        "time": 10,
+        "details": {
+          "shots": 8,
+          "points": 716.8770332209381
+        },
+        "seed": 1
+      },
+      {
+        "id": "kid-bubble",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 23.3,
+        "details": {
+          "points": 161
+        },
+        "seed": 1
+      },
+      {
+        "id": "kid-bubble",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 16.1,
+        "details": {
+          "points": 160
+        },
+        "seed": 1
+      },
+      {
+        "id": "kid-bubble",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 12.7,
+        "details": {
+          "points": 161
+        },
+        "seed": 1
+      },
+      {
+        "id": "blockgarden",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2.4,
+        "details": {
+          "points": 148
+        },
+        "seed": 1
+      },
+      {
+        "id": "blockgarden",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3.5,
+        "details": {
+          "points": 187
+        },
+        "seed": 1
+      },
+      {
+        "id": "blockgarden",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.3,
+        "details": {
+          "points": 212
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-020",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 25.3,
+        "details": {
+          "count": 3
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-020",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 47.8,
+        "details": {
+          "count": 3
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-020",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 47.9,
+        "details": {
+          "count": 3
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-002",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-002",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 0.2,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-002",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 0.2,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-025",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-025",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-025",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 16.2,
+        "details": {
+          "count": 5
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-040",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 42.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-040",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 36.8,
+        "details": {
+          "good": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-040",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 31.6,
+        "details": {
+          "good": 12
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-092",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 9.4,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-092",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.1,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "x64-092",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 13.6,
+        "details": {},
+        "seed": 1
+      },
+      {
+        "id": "robot30",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2,
+        "details": {
+          "level": 2
+        },
+        "seed": 1
+      },
+      {
+        "id": "robot30",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3,
+        "details": {
+          "level": 3
+        },
+        "seed": 1
+      },
+      {
+        "id": "robot30",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 4.2,
+        "details": {
+          "level": 4
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-038",
+        "d": 0,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-038",
+        "d": 1,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-038",
+        "d": 2,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 1
+      },
+      {
+        "id": "x64-007",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 34.9,
+        "details": {
+          "passed": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-007",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 30.2,
+        "details": {
+          "passed": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-007",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 26.6,
+        "details": {
+          "passed": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-008",
+        "d": 0,
+        "done": true,
+        "score": 98,
+        "time": 21.6,
+        "details": {
+          "good": 10,
+          "total": 11
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-008",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 22.9,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-008",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 23.7,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-009",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.9,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-009",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 22.4,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-009",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.3,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-012",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 10
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-012",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-012",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 14
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-019",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 33.3,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-019",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 28.4,
+        "details": {
+          "pollen": 46
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-019",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 33.4,
+        "details": {
+          "pollen": 46
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-023",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 37.7,
+        "details": {
+          "dist": 6201.294444444445
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-023",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 37.7,
+        "details": {
+          "dist": 6201.294444444445
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-023",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-022",
+        "d": 0,
+        "done": true,
+        "score": 87,
+        "time": 27.3,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-022",
+        "d": 1,
+        "done": true,
+        "score": 87,
+        "time": 23.9,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-022",
+        "d": 2,
+        "done": true,
+        "score": 87,
+        "time": 20.3,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-024",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 5.9,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-024",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 6.1,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-024",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 9.9,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-043",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-043",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-043",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-035",
+        "d": 0,
+        "done": true,
+        "score": 65,
+        "time": 15.9,
+        "details": {
+          "board": 21
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-035",
+        "d": 1,
+        "done": true,
+        "score": 95,
+        "time": 15.4,
+        "details": {
+          "board": 27
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-035",
+        "d": 2,
+        "done": true,
+        "score": 0,
+        "time": 15.4,
+        "details": {
+          "board": 8
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-036",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 1.6,
+        "details": {
+          "round": 2
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-036",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 2.4,
+        "details": {
+          "round": 3
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-036",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.3,
+        "details": {
+          "round": 4
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-087",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 39.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-087",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 34.3,
+        "details": {
+          "good": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-087",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 28.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "photo12",
+        "d": 0,
+        "done": true,
+        "score": 96,
+        "time": 13,
+        "details": {
+          "shots": 8,
+          "points": 770.912454743667
+        },
+        "seed": 2
+      },
+      {
+        "id": "photo12",
+        "d": 1,
+        "done": true,
+        "score": 95,
+        "time": 11.3,
+        "details": {
+          "shots": 8,
+          "points": 756.2712653296159
+        },
+        "seed": 2
+      },
+      {
+        "id": "photo12",
+        "d": 2,
+        "done": true,
+        "score": 96,
+        "time": 13.5,
+        "details": {
+          "shots": 8,
+          "points": 767.1390659325137
+        },
+        "seed": 2
+      },
+      {
+        "id": "kid-bubble",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 23.9,
+        "details": {
+          "points": 160
+        },
+        "seed": 2
+      },
+      {
+        "id": "kid-bubble",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 19.1,
+        "details": {
+          "points": 160
+        },
+        "seed": 2
+      },
+      {
+        "id": "kid-bubble",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 15.1,
+        "details": {
+          "points": 160
+        },
+        "seed": 2
+      },
+      {
+        "id": "blockgarden",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2.5,
+        "details": {
+          "points": 150
+        },
+        "seed": 2
+      },
+      {
+        "id": "blockgarden",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 2.9,
+        "details": {
+          "points": 175
+        },
+        "seed": 2
+      },
+      {
+        "id": "blockgarden",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 4,
+        "details": {
+          "points": 211
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-020",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 43.9,
+        "details": {
+          "count": 3
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-020",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 26.3,
+        "details": {
+          "count": 3
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-020",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 35.7,
+        "details": {
+          "count": 3
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-002",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-002",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-002",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-025",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-025",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-025",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-040",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 42.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-040",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 36.8,
+        "details": {
+          "good": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-040",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 31.6,
+        "details": {
+          "good": 12
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-092",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 9.5,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-092",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.1,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "x64-092",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 13.5,
+        "details": {},
+        "seed": 2
+      },
+      {
+        "id": "robot30",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2,
+        "details": {
+          "level": 2
+        },
+        "seed": 2
+      },
+      {
+        "id": "robot30",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3,
+        "details": {
+          "level": 3
+        },
+        "seed": 2
+      },
+      {
+        "id": "robot30",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 4.2,
+        "details": {
+          "level": 4
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-038",
+        "d": 0,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-038",
+        "d": 1,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-038",
+        "d": 2,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 2
+      },
+      {
+        "id": "x64-007",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 34.9,
+        "details": {
+          "passed": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-007",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 30.2,
+        "details": {
+          "passed": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-007",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 26.6,
+        "details": {
+          "passed": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-008",
+        "d": 0,
+        "done": true,
+        "score": 98,
+        "time": 20.7,
+        "details": {
+          "good": 10,
+          "total": 11
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-008",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 24.4,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-008",
+        "d": 2,
+        "done": true,
+        "score": 98,
+        "time": 24.9,
+        "details": {
+          "good": 10,
+          "total": 11
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-009",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.9,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-009",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 22.4,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-009",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.3,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-012",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 10
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-012",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-012",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 14
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-019",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 23.7,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-019",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 27.9,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-019",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 36.8,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-023",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-023",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 37.7,
+        "details": {
+          "dist": 6201.294444444445
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-023",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-022",
+        "d": 0,
+        "done": true,
+        "score": 87,
+        "time": 27.3,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-022",
+        "d": 1,
+        "done": true,
+        "score": 87,
+        "time": 24,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-022",
+        "d": 2,
+        "done": true,
+        "score": 87,
+        "time": 20.7,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-024",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 5.9,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-024",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 5.9,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-024",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.5,
+        "details": {
+          "shots": 2,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-043",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-043",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-043",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-035",
+        "d": 0,
+        "done": true,
+        "score": 35,
+        "time": 16.3,
+        "details": {
+          "board": 15
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-035",
+        "d": 1,
+        "done": true,
+        "score": 75,
+        "time": 15.9,
+        "details": {
+          "board": 23
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-035",
+        "d": 2,
+        "done": true,
+        "score": 50,
+        "time": 15.4,
+        "details": {
+          "board": 18
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-036",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 1.6,
+        "details": {
+          "round": 2
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-036",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 2.4,
+        "details": {
+          "round": 3
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-036",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.3,
+        "details": {
+          "round": 4
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-087",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 39.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-087",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 34.3,
+        "details": {
+          "good": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-087",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 28.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "photo12",
+        "d": 0,
+        "done": true,
+        "score": 96,
+        "time": 11.3,
+        "details": {
+          "shots": 8,
+          "points": 771.0787569769179
+        },
+        "seed": 3
+      },
+      {
+        "id": "photo12",
+        "d": 1,
+        "done": true,
+        "score": 96,
+        "time": 10.9,
+        "details": {
+          "shots": 8,
+          "points": 769.1083795019229
+        },
+        "seed": 3
+      },
+      {
+        "id": "photo12",
+        "d": 2,
+        "done": true,
+        "score": 95,
+        "time": 12.9,
+        "details": {
+          "shots": 8,
+          "points": 763.2746041882282
+        },
+        "seed": 3
+      },
+      {
+        "id": "kid-bubble",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.6,
+        "details": {
+          "points": 160
+        },
+        "seed": 3
+      },
+      {
+        "id": "kid-bubble",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 17.4,
+        "details": {
+          "points": 161
+        },
+        "seed": 3
+      },
+      {
+        "id": "kid-bubble",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.4,
+        "details": {
+          "points": 161
+        },
+        "seed": 3
+      },
+      {
+        "id": "blockgarden",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2.7,
+        "details": {
+          "points": 150
+        },
+        "seed": 3
+      },
+      {
+        "id": "blockgarden",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3.2,
+        "details": {
+          "points": 176
+        },
+        "seed": 3
+      },
+      {
+        "id": "blockgarden",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 2.9,
+        "details": {
+          "points": 212
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-020",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 49.3,
+        "details": {
+          "count": 3
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-020",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 31.5,
+        "details": {
+          "count": 3
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-020",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 31.1,
+        "details": {
+          "count": 3
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-002",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-002",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-002",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 0.2,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-025",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-025",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-025",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-040",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 42.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-040",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 36.8,
+        "details": {
+          "good": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-040",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 31.6,
+        "details": {
+          "good": 12
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-092",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 9.7,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-092",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.1,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "x64-092",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 13.7,
+        "details": {},
+        "seed": 3
+      },
+      {
+        "id": "robot30",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2,
+        "details": {
+          "level": 2
+        },
+        "seed": 3
+      },
+      {
+        "id": "robot30",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3,
+        "details": {
+          "level": 3
+        },
+        "seed": 3
+      },
+      {
+        "id": "robot30",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 4.2,
+        "details": {
+          "level": 4
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-038",
+        "d": 0,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-038",
+        "d": 1,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-038",
+        "d": 2,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 3
+      },
+      {
+        "id": "x64-007",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 34.9,
+        "details": {
+          "passed": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-007",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 30.2,
+        "details": {
+          "passed": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-007",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 26.6,
+        "details": {
+          "passed": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-008",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 20.7,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-008",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 23.2,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-008",
+        "d": 2,
+        "done": true,
+        "score": 98,
+        "time": 26.7,
+        "details": {
+          "good": 10,
+          "total": 11
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-009",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.9,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-009",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 22.4,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-009",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.3,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-012",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 10
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-012",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-012",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 14
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-019",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 31.3,
+        "details": {
+          "pollen": 47
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-019",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 25.5,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-019",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 35.2,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-023",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-023",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-023",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 37.7,
+        "details": {
+          "dist": 6201.294444444445
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-022",
+        "d": 0,
+        "done": true,
+        "score": 87,
+        "time": 27.4,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-022",
+        "d": 1,
+        "done": true,
+        "score": 87,
+        "time": 23.7,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-022",
+        "d": 2,
+        "done": true,
+        "score": 87,
+        "time": 20.2,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-024",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 5.9,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-024",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 6.4,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-024",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 9.9,
+        "details": {
+          "shots": 2,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-043",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-043",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-043",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-035",
+        "d": 0,
+        "done": true,
+        "score": 70,
+        "time": 16.3,
+        "details": {
+          "board": 22
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-035",
+        "d": 1,
+        "done": true,
+        "score": 60,
+        "time": 15.4,
+        "details": {
+          "board": 20
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-035",
+        "d": 2,
+        "done": true,
+        "score": 35,
+        "time": 15.4,
+        "details": {
+          "board": 15
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-036",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 1.6,
+        "details": {
+          "round": 2
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-036",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 2.4,
+        "details": {
+          "round": 3
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-036",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.3,
+        "details": {
+          "round": 4
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-087",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 39.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-087",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 34.3,
+        "details": {
+          "good": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-087",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 28.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "photo12",
+        "d": 0,
+        "done": true,
+        "score": 93,
+        "time": 10.6,
+        "details": {
+          "shots": 8,
+          "points": 742.1524591532503
+        },
+        "seed": 4
+      },
+      {
+        "id": "photo12",
+        "d": 1,
+        "done": true,
+        "score": 90,
+        "time": 12.6,
+        "details": {
+          "shots": 8,
+          "points": 721.2478603963912
+        },
+        "seed": 4
+      },
+      {
+        "id": "photo12",
+        "d": 2,
+        "done": true,
+        "score": 94,
+        "time": 13.9,
+        "details": {
+          "shots": 8,
+          "points": 751.2239948322282
+        },
+        "seed": 4
+      },
+      {
+        "id": "kid-bubble",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 20.5,
+        "details": {
+          "points": 164
+        },
+        "seed": 4
+      },
+      {
+        "id": "kid-bubble",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 17,
+        "details": {
+          "points": 160
+        },
+        "seed": 4
+      },
+      {
+        "id": "kid-bubble",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 14.1,
+        "details": {
+          "points": 161
+        },
+        "seed": 4
+      },
+      {
+        "id": "blockgarden",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2.8,
+        "details": {
+          "points": 151
+        },
+        "seed": 4
+      },
+      {
+        "id": "blockgarden",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3.1,
+        "details": {
+          "points": 187
+        },
+        "seed": 4
+      },
+      {
+        "id": "blockgarden",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.6,
+        "details": {
+          "points": 211
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-020",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 49.4,
+        "details": {
+          "count": 3
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-020",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 40.3,
+        "details": {
+          "count": 3
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-020",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 38.6,
+        "details": {
+          "count": 3
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-002",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-002",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-002",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 0.2,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-025",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-025",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-025",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-040",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 42.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-040",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 36.8,
+        "details": {
+          "good": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-040",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 31.6,
+        "details": {
+          "good": 12
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-092",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 9.5,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-092",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "x64-092",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 13.6,
+        "details": {},
+        "seed": 4
+      },
+      {
+        "id": "robot30",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2,
+        "details": {
+          "level": 2
+        },
+        "seed": 4
+      },
+      {
+        "id": "robot30",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3,
+        "details": {
+          "level": 3
+        },
+        "seed": 4
+      },
+      {
+        "id": "robot30",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 4.2,
+        "details": {
+          "level": 4
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-038",
+        "d": 0,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-038",
+        "d": 1,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-038",
+        "d": 2,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 4
+      },
+      {
+        "id": "x64-007",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 34.9,
+        "details": {
+          "passed": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-007",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 30.2,
+        "details": {
+          "passed": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-007",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 26.6,
+        "details": {
+          "passed": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-008",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 19.1,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-008",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 23,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-008",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 23.8,
+        "details": {
+          "good": 10,
+          "total": 10
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-009",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.9,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-009",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 22.4,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-009",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.3,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-012",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 10
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-012",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-012",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 11.7,
+        "details": {
+          "level": 14
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-019",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 35.3,
+        "details": {
+          "pollen": 47
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-019",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 26.8,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-019",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 36.4,
+        "details": {
+          "pollen": 45
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-023",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-023",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 37.6,
+        "details": {
+          "dist": 6201.211111111112
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-023",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 37.7,
+        "details": {
+          "dist": 6201.294444444445
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-022",
+        "d": 0,
+        "done": true,
+        "score": 87,
+        "time": 27.8,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-022",
+        "d": 1,
+        "done": true,
+        "score": 87,
+        "time": 24.5,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-022",
+        "d": 2,
+        "done": true,
+        "score": 87,
+        "time": 20.6,
+        "details": {
+          "throws": 12,
+          "catches": 0
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-024",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 5.9,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-024",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 6,
+        "details": {
+          "shots": 1,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-024",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 7.9,
+        "details": {
+          "shots": 2,
+          "frame": 3,
+          "total": 30
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-043",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-043",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-043",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 21.7,
+        "details": {
+          "made": 10,
+          "shots": 10
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-035",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 15.4,
+        "details": {
+          "board": 30
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-035",
+        "d": 1,
+        "done": true,
+        "score": 75,
+        "time": 15.4,
+        "details": {
+          "board": 23
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-035",
+        "d": 2,
+        "done": true,
+        "score": 0,
+        "time": 15.4,
+        "details": {
+          "board": 7
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-036",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 1.6,
+        "details": {
+          "round": 2
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-036",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 2.4,
+        "details": {
+          "round": 3
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-036",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.3,
+        "details": {
+          "round": 4
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-087",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 39.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-087",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 34.3,
+        "details": {
+          "good": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-087",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 28.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "photo12",
+        "d": 0,
+        "done": true,
+        "score": 96,
+        "time": 11.7,
+        "details": {
+          "shots": 8,
+          "points": 768.8451114621762
+        },
+        "seed": 5
+      },
+      {
+        "id": "photo12",
+        "d": 1,
+        "done": true,
+        "score": 90,
+        "time": 11.4,
+        "details": {
+          "shots": 8,
+          "points": 718.360607789129
+        },
+        "seed": 5
+      },
+      {
+        "id": "photo12",
+        "d": 2,
+        "done": true,
+        "score": 96,
+        "time": 13.1,
+        "details": {
+          "shots": 8,
+          "points": 769.3145521412551
+        },
+        "seed": 5
+      },
+      {
+        "id": "kid-bubble",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 19.3,
+        "details": {
+          "points": 160
+        },
+        "seed": 5
+      },
+      {
+        "id": "kid-bubble",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 17.4,
+        "details": {
+          "points": 161
+        },
+        "seed": 5
+      },
+      {
+        "id": "kid-bubble",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 12.1,
+        "details": {
+          "points": 166
+        },
+        "seed": 5
+      },
+      {
+        "id": "blockgarden",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2.4,
+        "details": {
+          "points": 150
+        },
+        "seed": 5
+      },
+      {
+        "id": "blockgarden",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 2.8,
+        "details": {
+          "points": 179
+        },
+        "seed": 5
+      },
+      {
+        "id": "blockgarden",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 3.7,
+        "details": {
+          "points": 222
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-020",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 38.1,
+        "details": {
+          "count": 3
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-020",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 52.3,
+        "details": {
+          "count": 3
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-020",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 32.2,
+        "details": {
+          "count": 3
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-002",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-002",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 0.1,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-002",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 0.2,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-025",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-025",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 16.9,
+        "details": {
+          "count": 5
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-025",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 14.4,
+        "details": {
+          "count": 5
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-040",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 42.9,
+        "details": {
+          "good": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-040",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 36.8,
+        "details": {
+          "good": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-040",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 31.6,
+        "details": {
+          "good": 12
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-092",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 9.8,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-092",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 11,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "x64-092",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 13.8,
+        "details": {},
+        "seed": 5
+      },
+      {
+        "id": "robot30",
+        "d": 0,
+        "done": true,
+        "score": 100,
+        "time": 2,
+        "details": {
+          "level": 2
+        },
+        "seed": 5
+      },
+      {
+        "id": "robot30",
+        "d": 1,
+        "done": true,
+        "score": 100,
+        "time": 3,
+        "details": {
+          "level": 3
+        },
+        "seed": 5
+      },
+      {
+        "id": "robot30",
+        "d": 2,
+        "done": true,
+        "score": 100,
+        "time": 4.2,
+        "details": {
+          "level": 4
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-038",
+        "d": 0,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-038",
+        "d": 1,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 5
+      },
+      {
+        "id": "x64-038",
+        "d": 2,
+        "done": true,
+        "score": 88,
+        "time": 8.5,
+        "details": {
+          "notes": 16,
+          "played": 2,
+          "manualSubmissionRequired": true
+        },
+        "seed": 5
+      }
+    ],
+    "note": "Automated action strategies, not human enjoyment tests. Creative sequencer submission manually triggered; Reversi can legitimately lose."
+  },
+  "choiceRegression": [
+    {
+      "st": "태아기",
+      "duplicates": 0,
+      "repeats": 0
+    },
+    {
+      "st": "영유아기",
+      "duplicates": 0,
+      "repeats": 0
+    },
+    {
+      "st": "초등학교",
+      "duplicates": 0,
+      "repeats": 0
+    },
+    {
+      "st": "중학교",
+      "duplicates": 0,
+      "repeats": 0
+    },
+    {
+      "st": "고등학교",
+      "duplicates": 0,
+      "repeats": 0
+    }
+  ],
+  "standaloneAndAudit": {
+    "standaloneGames": 28,
+    "newFilter": 22,
+    "search": true,
+    "feedbackStored": true,
+    "auditRows": 198,
+    "duplicateFilter": 50,
+    "errors": []
+  }
+}

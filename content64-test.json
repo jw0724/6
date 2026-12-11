@@ -1,0 +1,374 @@
+{
+  "inventory": {
+    "legacyActivities": 474,
+    "legacyGames": 102,
+    "newGames": 96,
+    "newActivities": 900,
+    "engineFamilies": 24,
+    "stageCounts": {
+      "태아기": 50,
+      "영유아기": 120,
+      "초등학교": 180,
+      "중학교": 220,
+      "고등학교": 260,
+      "공통": 70
+    }
+  },
+  "engine_skip": {
+    "total": 288,
+    "failed": []
+  },
+  "ui_callbacks": {
+    "total": 96,
+    "failed": []
+  },
+  "page_errors": [],
+  "solver": {
+    "model": {
+      "total": 288,
+      "passed": 288,
+      "failed": [],
+      "below60": [
+        {
+          "id": "x64-035",
+          "d": 2,
+          "score": 55,
+          "ok": true
+        },
+        {
+          "id": "x64-048",
+          "d": 2,
+          "score": 55,
+          "ok": true
+        },
+        {
+          "id": "x64-083",
+          "d": 2,
+          "score": 55,
+          "ok": true
+        },
+        {
+          "id": "x64-091",
+          "d": 2,
+          "score": 55,
+          "ok": true
+        }
+      ],
+      "scoreMean": 98.27083333333333
+    },
+    "ui": {
+      "total": 24,
+      "passed": 24,
+      "failed": [],
+      "scores": [
+        {
+          "id": "x64-094",
+          "family": "rotation",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-093",
+          "family": "packing",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-088",
+          "family": "pattern",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-080",
+          "family": "layout",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-095",
+          "family": "compose",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-079",
+          "family": "schedule",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-054",
+          "family": "flight",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-043",
+          "family": "aim",
+          "score": 97,
+          "ok": true
+        },
+        {
+          "id": "x64-085",
+          "family": "rhythm",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-065",
+          "family": "sort",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-012",
+          "family": "stack",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-066",
+          "family": "command",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-096",
+          "family": "path",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-018",
+          "family": "slide",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-044",
+          "family": "dodge",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-025",
+          "family": "stealth",
+          "score": 95,
+          "ok": true
+        },
+        {
+          "id": "x64-074",
+          "family": "deduce",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-067",
+          "family": "network",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-091",
+          "family": "territory",
+          "score": 91,
+          "ok": true
+        },
+        {
+          "id": "x64-086",
+          "family": "factory",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-089",
+          "family": "relay",
+          "score": 91,
+          "ok": true
+        },
+        {
+          "id": "x64-078",
+          "family": "balance",
+          "score": 90,
+          "ok": true
+        },
+        {
+          "id": "x64-092",
+          "family": "manage",
+          "score": 100,
+          "ok": true
+        },
+        {
+          "id": "x64-082",
+          "family": "budget",
+          "score": 94,
+          "ok": true
+        }
+      ]
+    }
+  },
+  "choice": [
+    {
+      "stage": "태아기",
+      "actualStage": "태아기",
+      "boards": 150,
+      "duplicates": 0,
+      "repeats": 0,
+      "minigameBoards": 150,
+      "short": 0,
+      "unstable": 0,
+      "distinct": 118
+    },
+    {
+      "stage": "영유아기",
+      "actualStage": "영유아기",
+      "boards": 150,
+      "duplicates": 0,
+      "repeats": 0,
+      "minigameBoards": 150,
+      "short": 0,
+      "unstable": 0,
+      "distinct": 278
+    },
+    {
+      "stage": "초등학교",
+      "actualStage": "초등학교",
+      "boards": 150,
+      "duplicates": 0,
+      "repeats": 0,
+      "minigameBoards": 150,
+      "short": 0,
+      "unstable": 0,
+      "distinct": 318
+    },
+    {
+      "stage": "중학교",
+      "actualStage": "중학교",
+      "boards": 150,
+      "duplicates": 0,
+      "repeats": 0,
+      "minigameBoards": 150,
+      "short": 0,
+      "unstable": 0,
+      "distinct": 348
+    },
+    {
+      "stage": "고등학교",
+      "actualStage": "고등학교",
+      "boards": 150,
+      "duplicates": 0,
+      "repeats": 0,
+      "minigameBoards": 150,
+      "short": 0,
+      "unstable": 0,
+      "distinct": 364
+    }
+  ],
+  "integration": [
+    {
+      "stage": "태아기",
+      "mode": "ordinary",
+      "available": 44,
+      "id": "act64-0007",
+      "turnChanged": true,
+      "ok": true,
+      "result": "가족 사진 · 고르기 · 결과"
+    },
+    {
+      "stage": "태아기",
+      "mode": "arcade",
+      "available": 6,
+      "id": "act64-0001",
+      "turnChanged": true,
+      "ok": true,
+      "result": "별빛 오르골 공방 · 결과"
+    },
+    {
+      "stage": "영유아기",
+      "mode": "ordinary",
+      "available": 106,
+      "id": "act64-0065",
+      "turnChanged": true,
+      "ok": true,
+      "result": "색깔 블록 · 새로운 방식으로 놀기 · 결과"
+    },
+    {
+      "stage": "영유아기",
+      "mode": "arcade",
+      "available": 14,
+      "id": "act64-0051",
+      "turnChanged": true,
+      "ok": true,
+      "result": "풍선 배달부 · 결과"
+    },
+    {
+      "stage": "초등학교",
+      "mode": "ordinary",
+      "available": 158,
+      "id": "act64-0193",
+      "turnChanged": true,
+      "ok": true,
+      "result": "학교 도서 · 내용 살펴보기 · 결과"
+    },
+    {
+      "stage": "초등학교",
+      "mode": "arcade",
+      "available": 22,
+      "id": "act64-0171",
+      "turnChanged": true,
+      "ok": true,
+      "result": "미니 골프 탐험 · 결과"
+    },
+    {
+      "stage": "중학교",
+      "mode": "ordinary",
+      "available": 198,
+      "id": "act64-0373",
+      "turnChanged": true,
+      "ok": true,
+      "result": "수학 탐구 노트 · 핵심 개념 정리하기 · 결과"
+    },
+    {
+      "stage": "중학교",
+      "mode": "arcade",
+      "available": 22,
+      "id": "act64-0351",
+      "turnChanged": true,
+      "ok": true,
+      "result": "농구 자유투 리그 · 결과"
+    },
+    {
+      "stage": "고등학교",
+      "mode": "ordinary",
+      "available": 238,
+      "id": "act64-0593",
+      "turnChanged": true,
+      "ok": true,
+      "result": "미적분 탐구 · 핵심 개념 정리하기 · 결과"
+    },
+    {
+      "stage": "고등학교",
+      "mode": "arcade",
+      "available": 22,
+      "id": "act64-0571",
+      "turnChanged": true,
+      "ok": true,
+      "result": "알고리즘 챌린지 · 결과"
+    }
+  ],
+  "practiceIsolation": {
+    "lifeUnchanged": true,
+    "practiceRecorded": true,
+    "score": 0
+  },
+  "testEnvironment": "Chromium document injection; localStorage mock; no hosted navigation",
+  "assets": {
+    "image_data_refs": 379,
+    "distinct_image_data_refs": 379,
+    "unchanged": true
+  },
+  "scope": "96 playable prototypes in 24 shared engine families; 900 added activity records, 96 linked to new games; 474 legacy activities and 102 legacy games retained. Individual art, unique finished rules, full life progression and hosted deployment not tested.",
+  "source": "v0.63 compatible choice-fix",
+  "newVersion": "0.64"
+}

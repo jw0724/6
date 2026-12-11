@@ -1,0 +1,488 @@
+{
+  "environment": "Chromium script injection, original asset scripts, mocked localStorage; routed HTTP navigation blocked by environment",
+  "life": {
+    "coverage": [
+      {
+        "st": "태아기",
+        "actualStage": "태아기",
+        "eligible": 128,
+        "eligibleNew": 10,
+        "seenNew": 10,
+        "seenGames": [
+          "v68-mobile"
+        ],
+        "boards": 150,
+        "dups": 0,
+        "repeats": 0,
+        "unstable": 0
+      },
+      {
+        "st": "영유아기",
+        "actualStage": "영유아기",
+        "eligible": 288,
+        "eligibleNew": 10,
+        "seenNew": 10,
+        "seenGames": [
+          "v68-bounce",
+          "v68-picture"
+        ],
+        "boards": 150,
+        "dups": 0,
+        "repeats": 0,
+        "unstable": 0
+      },
+      {
+        "st": "초등학교",
+        "actualStage": "초등학교",
+        "eligible": 328,
+        "eligibleNew": 10,
+        "seenNew": 10,
+        "seenGames": [
+          "v68-chess",
+          "v68-glider",
+          "v68-island"
+        ],
+        "boards": 150,
+        "dups": 0,
+        "repeats": 0,
+        "unstable": 0
+      },
+      {
+        "st": "중학교",
+        "actualStage": "중학교",
+        "eligible": 358,
+        "eligibleNew": 10,
+        "seenNew": 10,
+        "seenGames": [
+          "v68-chess",
+          "v68-curl",
+          "v68-library"
+        ],
+        "boards": 150,
+        "dups": 0,
+        "repeats": 0,
+        "unstable": 0
+      },
+      {
+        "st": "고등학교",
+        "actualStage": "고등학교",
+        "eligible": 395,
+        "eligibleNew": 10,
+        "seenNew": 10,
+        "seenGames": [
+          "v68-curl",
+          "v68-network",
+          "v68-kart",
+          "v68-chess"
+        ],
+        "boards": 150,
+        "dups": 0,
+        "repeats": 0,
+        "unstable": 0
+      }
+    ],
+    "results": [
+      {
+        "st": "태아기",
+        "id": "v68-act-0-00",
+        "arc": "v68-mobile",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-01",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-02",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-03",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-04",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-05",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-06",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-07",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-08",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "태아기",
+        "id": "v68-act-0-09",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-00",
+        "arc": "v68-bounce",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-01",
+        "arc": "v68-picture",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-02",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-03",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-04",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-05",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-06",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-07",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-08",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "영유아기",
+        "id": "v68-act-1-09",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-00",
+        "arc": "v68-island",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-01",
+        "arc": "v68-glider",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-02",
+        "arc": "v68-chess",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-03",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-04",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-05",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-06",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-07",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-08",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "초등학교",
+        "id": "v68-act-2-09",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-00",
+        "arc": "v68-library",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-01",
+        "arc": "v68-curl",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-02",
+        "arc": "v68-chess",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-03",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-04",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-05",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-06",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-07",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-08",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "중학교",
+        "id": "v68-act-3-09",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-00",
+        "arc": "v68-kart",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-01",
+        "arc": "v68-network",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-02",
+        "arc": "v68-chess",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-03",
+        "arc": "v68-curl",
+        "offered": true,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-04",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-05",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-06",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-07",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-08",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      },
+      {
+        "st": "고등학교",
+        "id": "v68-act-4-09",
+        "arc": null,
+        "offered": false,
+        "changed": true,
+        "ok": true
+      }
+    ]
+  },
+  "errors": []
+}

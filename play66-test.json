@@ -1,0 +1,375 @@
+{
+  "environment": "Chromium script injection; localStorage mock; actual hosted navigation blocked",
+  "inventory": {
+    "legacyActivities": 474,
+    "legacyGames": 102,
+    "newGames": 96,
+    "newActivities": 900,
+    "engineFamilies": 24,
+    "stageCounts": {
+      "태아기": 50,
+      "영유아기": 120,
+      "초등학교": 180,
+      "중학교": 220,
+      "고등학교": 260,
+      "공통": 70
+    }
+  },
+  "ui": [
+    {
+      "id": "x64-021",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-021",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-021",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-017",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-017",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-017",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-044",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-044",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "x64-044",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "jump",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "jump",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 1,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "jump",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 1,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "fish30",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 11,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "fish30",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 12,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "fish30",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 10,
+        "difficulty": 2,
+        "auto": false
+      }
+    },
+    {
+      "id": "kitchen30",
+      "difficulty": 0,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 0,
+        "auto": false
+      }
+    },
+    {
+      "id": "kitchen30",
+      "difficulty": 1,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 1,
+        "auto": false
+      }
+    },
+    {
+      "id": "kitchen30",
+      "difficulty": 2,
+      "control": true,
+      "pause": true,
+      "result": {
+        "score": 0,
+        "difficulty": 2,
+        "auto": false
+      }
+    }
+  ],
+  "model": [
+    {
+      "id": "x64-017",
+      "d": 0,
+      "check": "physics merge",
+      "ok": true
+    },
+    {
+      "id": "x64-044",
+      "d": 0,
+      "check": "valid rally",
+      "ok": true,
+      "score": 100,
+      "rally": 10
+    },
+    {
+      "id": "fish30",
+      "d": 0,
+      "check": "catch with feedback control",
+      "ok": true,
+      "score": 100
+    },
+    {
+      "id": "kitchen30",
+      "d": 0,
+      "check": "complete orders with NPC",
+      "ok": true,
+      "served": 8,
+      "score": 100
+    },
+    {
+      "id": "jump",
+      "d": 0,
+      "check": "jump runner",
+      "ok": true,
+      "coins": 88,
+      "score": 100
+    },
+    {
+      "id": "x64-017",
+      "d": 1,
+      "check": "physics merge",
+      "ok": true
+    },
+    {
+      "id": "x64-044",
+      "d": 1,
+      "check": "valid rally",
+      "ok": true,
+      "score": 100,
+      "rally": 32
+    },
+    {
+      "id": "fish30",
+      "d": 1,
+      "check": "catch with feedback control",
+      "ok": true,
+      "score": 100
+    },
+    {
+      "id": "kitchen30",
+      "d": 1,
+      "check": "complete orders with NPC",
+      "ok": true,
+      "served": 10,
+      "score": 100
+    },
+    {
+      "id": "jump",
+      "d": 1,
+      "check": "jump runner",
+      "ok": true,
+      "coins": 78,
+      "score": 100
+    },
+    {
+      "id": "x64-017",
+      "d": 2,
+      "check": "physics merge",
+      "ok": true
+    },
+    {
+      "id": "x64-044",
+      "d": 2,
+      "check": "valid rally",
+      "ok": true,
+      "score": 0,
+      "rally": 65
+    },
+    {
+      "id": "fish30",
+      "d": 2,
+      "check": "catch with feedback control",
+      "ok": true,
+      "score": 100
+    },
+    {
+      "id": "kitchen30",
+      "d": 2,
+      "check": "complete orders with NPC",
+      "ok": true,
+      "served": 12,
+      "score": 100
+    },
+    {
+      "id": "jump",
+      "d": 2,
+      "check": "jump runner",
+      "ok": true,
+      "coins": 66,
+      "score": 100
+    }
+  ],
+  "practice": {
+    "unchanged": true,
+    "recorded": true
+  },
+  "featured": 6,
+  "mobile": {
+    "canvasWidth": 334,
+    "withinViewport": true,
+    "documentWidth": 390
+  },
+  "errors": [],
+  "golfFullCourse": {
+    "method": "fixed-step model search, not human play",
+    "results": [
+      {
+        "difficulty": 0,
+        "holes": 3,
+        "strokes": 7,
+        "score": 100,
+        "passed": true
+      },
+      {
+        "difficulty": 1,
+        "holes": 3,
+        "strokes": 7,
+        "score": 100,
+        "passed": true
+      },
+      {
+        "difficulty": 2,
+        "holes": 3,
+        "strokes": 7,
+        "score": 100,
+        "passed": true
+      }
+    ]
+  },
+  "limitations": [
+    "No human testers; fun and replay value unverified.",
+    "Real hosted navigation blocked; scripts injected into Chromium with mocked localStorage.",
+    "Hard pong model sustained a rally but did not finish the match in allotted simulation.",
+    "Fruit merge test checks merge behavior, not full target score.",
+    "Mobile layout tested at 390px in Chromium, not real phone."
+  ]
+}

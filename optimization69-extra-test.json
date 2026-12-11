@@ -1,0 +1,48 @@
+{
+  "original": {
+    "documentBytes": 5596419,
+    "initialRequestCount": 30,
+    "initialPayloadBytes": 87181524,
+    "initialImageRequests": 0,
+    "initialImageBytes": 0,
+    "games": 208,
+    "activities": 1424,
+    "errors": [],
+    "failedRequests": []
+  },
+  "optimized": {
+    "documentBytes": 1117501,
+    "initialRequestCount": 47,
+    "initialPayloadBytes": 2789082,
+    "initialImageRequests": 17,
+    "initialImageBytes": 343792,
+    "games": 208,
+    "activities": 1424,
+    "errors": [],
+    "failedRequests": []
+  },
+  "saveCompatibility": {
+    "source": {
+      "name": "서진",
+      "sex": "여",
+      "date": 1649980800000,
+      "phase": "life"
+    },
+    "loaded": {
+      "key": "our-seasons-v4",
+      "name": "서진",
+      "sex": "여",
+      "date": 1649980800000,
+      "phase": "life",
+      "valid": true
+    },
+    "passed": true
+  },
+  "atlas": {
+    "total": 30,
+    "passed": 30,
+    "failures": []
+  },
+  "errors": [],
+  "failedRequests": []
+}
